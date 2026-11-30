@@ -949,7 +949,9 @@ export default function Video() {
               <div className={styles["sidebar-list-item"]}>
                 <h3>
                   <PieChartIcon fontSize="small" aria-hidden="true" />{" "}
-                  {t("videoPage.discipline")}
+                  {t("videoPage.discipline", {
+                    count: video.discipline_details?.length ?? 0,
+                  })}
                 </h3>
                 <ul>
                   {video.discipline_details?.length ? (
@@ -969,7 +971,9 @@ export default function Video() {
               <div className={styles["sidebar-list-item"]}>
                 <h3>
                   <SchoolIcon aria-hidden="true" fontSize="small" />{" "}
-                  {t("videoPage.contributors")}
+                  {t("videoPage.contributors", {
+                    count: coOwnersUsers?.length ?? 0,
+                  })}
                 </h3>
                 <p className={styles["sidebar-text"]}>
                   {getVideoOwnerDisplayName(
