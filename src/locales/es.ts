@@ -968,7 +968,7 @@ export const es: TranslationKeys = {
     subtitleDescription:
       "Añade archivos de subtítulos en formato .vtt o .srt. Cada archivo corresponde a un idioma.",
     subtitleLanguageLabel: "Idioma",
-    subtitleSupportedFormat: "Formato compatible: {format}",
+    subtitleSupportedFormat: "Formatos compatibles: {format}",
     addSubtitleBtn: "Añadir el subtítulo",
     cannotAddSubtitle: "No se puede añadir un subtítulo a este vídeo.",
     selectSubtitleFile: "Selecciona un archivo de subtítulos.",
