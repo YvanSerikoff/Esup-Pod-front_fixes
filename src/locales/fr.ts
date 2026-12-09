@@ -4,6 +4,7 @@ export const fr = {
     // Common words
     title: "Titre",
     description: "Description",
+    admin: "Admin",
 
     // Actions
     close: "Fermer",
@@ -20,6 +21,8 @@ export const fr = {
     selectAll: "Tout sélectionner",
     stayOnPage: "Rester sur la page",
     leaveWithoutSaving: "Quitter sans enregistrer",
+    play: "Lecture",
+    pause: "Pause",
 
     // Status & authentication
     login: "Connexion",

@@ -6,6 +6,7 @@ export const en: TranslationKeys = {
     // Common words
     title: "Title",
     description: "Description",
+    admin: "Admin",
 
     // Actions
     close: "Close",
@@ -22,6 +23,8 @@ export const en: TranslationKeys = {
     selectAll: "Select all",
     stayOnPage: "Stay on page",
     leaveWithoutSaving: "Leave without saving",
+    play: "Play",
+    pause: "Pause",
 
     // Status & connection
     login: "Log in",

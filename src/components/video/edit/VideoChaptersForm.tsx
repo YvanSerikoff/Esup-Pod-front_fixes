@@ -237,7 +237,7 @@ export default function VideoChaptersForm({ video }: Props) {
                 type="button"
                 onClick={togglePlay}
                 className={styles.chapterPlayButton}
-                title={isPlaying ? "Pause" : "Lecture"}
+                title={isPlaying ? t("common.pause") : t("common.play")}
               >
                 {isPlaying ? (
                   <PauseIcon aria-hidden="true" />

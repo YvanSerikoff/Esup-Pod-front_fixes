@@ -780,7 +780,7 @@ export default function BulkActionsBar({
                     <span className={styles.bulkVideoId}>#{video.id}</span>
                     <span className={styles.bulkVideoTitle}>{video.title}</span>
                     {isEncoding && (
-                      <Tooltip title="Encodage en cours" placement="left">
+                      <Tooltip title={t("pending.encoding")} placement="left">
                         <span className={styles.bulkEncodingBadge}>
                           {t("pending.encoding")}
                         </span>
