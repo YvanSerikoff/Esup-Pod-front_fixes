@@ -672,7 +672,7 @@ export const en: TranslationKeys = {
     mainLanguage: "Main language",
     keywords: "Keywords",
     keywordsloading: "Loading keywords…",
-    discipline: "{count, plural, one {Disciplina} other {Disciplinas}}",
+    discipline: "{count, plural, one {Discipline} other {Disciplines}}",
     contributors: "{count, plural, one {Contributor} other {Contributors}}",
     license: "License",
     cursus: "Education level",
