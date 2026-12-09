@@ -80,7 +80,7 @@ export default function LiveBlockComponent({ block }: LiveBlockProps) {
                   href={`/live/${live.slug}`}
                   className={styles["live-item"]}
                 >
-                  <span className={styles["red-dot"]} />
+                  <span aria-hidden="true" className={styles["red-dot"]} />
                   <span className={styles["live-title"]}>{live.title}</span>
                 </Link>
               </li>
