@@ -202,7 +202,11 @@ export function AuthMenu({
     <div>
       <div className={styles["navbar-profil"]}>
         <Tooltip
-          title={user.is_staff ? `${user.username} (${t("common.admin")})` : user.username}
+          title={
+            user.is_staff
+              ? `${user.username} (${t("common.admin")})`
+              : user.username
+          }
           arrow
         >
           <IconButton

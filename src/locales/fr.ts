@@ -39,7 +39,7 @@ export const fr = {
     backToHomepage: "Retour à l'accueil",
     tab: "Tableau de bord",
     commingSoon: "Fonctionnalité à venir",
-    breadcrumb:"Fil d’Ariane",
+    breadcrumb: "Fil d’Ariane",
 
     // Entities (singular / plural)
     video: "Vidéo",
