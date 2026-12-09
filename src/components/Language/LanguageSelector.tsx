@@ -17,7 +17,7 @@ interface LanguageSelectorProps {
 }
 
 export function LanguageSelector({ className }: LanguageSelectorProps) {
-  const { locale, setLocale, supportedLocales } = useTranslation();
+  const { t, locale, setLocale, supportedLocales } = useTranslation();
   const [anchorEl, setAnchorEl] = useState<null | HTMLElement>(null);
   const open = Boolean(anchorEl);
 
@@ -42,7 +42,7 @@ export function LanguageSelector({ className }: LanguageSelectorProps) {
         aria-controls={open ? "language-menu" : undefined}
         aria-haspopup="true"
         aria-expanded={open ? "true" : undefined}
-        aria-label="Changer de langue"
+        aria-label={t("common.changeLanguage")}
         startIcon={
           <LanguageIcon
             aria-hidden="true"

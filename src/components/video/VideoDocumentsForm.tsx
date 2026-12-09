@@ -135,7 +135,7 @@ export function VideoDocumentsForm({ videoId }: VideoDocumentsFormProps) {
               <ListItemSecondaryAction>
                 <IconButton
                   edge="end"
-                  aria-label="delete"
+                  aria-label={t("common.delete")}
                   onClick={() => handleDelete(doc.id)}
                   disabled={isDeleting}
                 >

@@ -36,6 +36,7 @@ export const fr = {
     backToHomepage: "Retour à l'accueil",
     tab: "Tableau de bord",
     commingSoon: "Fonctionnalité à venir",
+    breadcrumb:"Fil d’Ariane",
 
     // Entities (singular / plural)
     video: "Vidéo",
@@ -103,6 +104,7 @@ export const fr = {
     // Miscellaneous
     recently: "Récemment",
     default: "Par défaut",
+    changeLanguage: "Changer de langue",
 
     collectionCountLabel:
       "{count, plural, one {# {label} trouvé} other {# {label} trouvés}}",

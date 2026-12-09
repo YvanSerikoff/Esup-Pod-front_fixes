@@ -38,6 +38,7 @@ export const es: TranslationKeys = {
     backToHomepage: "Volver a la página de inicio",
     tab: "Panel de control",
     commingSoon: "Próximamente",
+    breadcrumb: "Miga de pan",
 
     // Entities (singular / plural)
     video: "Vídeo",
@@ -106,6 +107,7 @@ export const es: TranslationKeys = {
     // Miscellaneous
     recently: "Recientemente",
     default: "Predeterminado",
+    changeLanguage: "Cambiar de idioma",
 
     collectionCountLabel:
       "{count, plural, one {# {label} encontrado} other {# {label} encontrados}}",

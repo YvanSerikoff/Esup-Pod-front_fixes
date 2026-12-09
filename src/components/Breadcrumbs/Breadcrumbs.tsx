@@ -69,7 +69,7 @@ export default function Breadcrumb() {
   };
 
   return (
-    <Breadcrumbs className={styles.breadcrumb} aria-label="breadcrumb">
+    <Breadcrumbs className={styles.breadcrumb} aria-label={t("common.breadcrumb")}>
       <Link underline="hover" className={styles["breadcrumb-link"]} href="/">
         {t("common.home")}
       </Link>
