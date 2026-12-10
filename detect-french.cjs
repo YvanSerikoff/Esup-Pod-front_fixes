@@ -19,9 +19,9 @@
  *   --json [name]
  *       Generates a JSON report.
  *       Without a name:
- *         detect-fr-report.json
+ *         reports/detect-fr-report.json
  *       With a name:
- *         <name>-fr-report.json
+ *         reports/<name>-fr-report.json
  *
  *   --jsx-only
  *       Analyzes JSX only:
@@ -62,14 +62,14 @@
  *       Analyzes JSX text only.
  *
  *   node detect-french.cjs --json
- *       Generates "detect-fr-report.json".
+ *       Generates "reports/detect-fr-report.json".
  *
  *   node detect-french.cjs --json test
- *       Generates "test-fr-report.json".
+ *       Generates "reports/test-fr-report.json".
  *
  *   node detect-french.cjs --only-locales --json locales
- *       Generates "locales-fr-report.json" with only the results
- *       from locale files.
+ *       Generates "reports/locales-fr-report.json" with only the
+ *       results from locale files.
  */
 
 const fs = require("fs");
@@ -352,6 +352,7 @@ console.log(
 );
 
 if (jsonOut) {
+  const reportPath = path.join(__dirname, "reports", path.basename(jsonOut));
   const report = files.map((file) => ({
     file,
     texts: [...byFile.get(file).entries()]
@@ -363,7 +364,10 @@ if (jsonOut) {
       })),
   }));
 
-  fs.writeFileSync(jsonOut, JSON.stringify(report, null, 2), "utf8");
+  fs.mkdirSync(path.dirname(reportPath), { recursive: true });
+  fs.writeFileSync(reportPath, JSON.stringify(report, null, 2), "utf8");
 
-  console.log(`📝 Report written to ${"\x1b[32m"} ${jsonOut} ${"\x1b[0m"}`);
+  console.log(
+    `📝 Report written to ${"\x1b[32m"} ${path.relative(__dirname, reportPath)} ${"\x1b[0m"}`
+  );
 }

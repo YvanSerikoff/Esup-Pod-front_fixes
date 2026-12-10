@@ -46,9 +46,6 @@ yarn-error.log*
 next-env.d.ts
 
 # scripts
-detect-french_perso.cjs
 /reports
-rapport.json
-*-fr-report.json
 RECAP_i18n.md
 lint_results.json
