@@ -41,7 +41,7 @@ export function ProfileMenuContent({
           onClick={onClose}
           aria-label={t("sidebar.closeMenu")}
         >
-          <CloseIcon aria-hidden="true" />
+          <CloseIcon/>
         </Button>
       )}
 
@@ -58,7 +58,6 @@ export function ProfileMenuContent({
         >
           <PanoramaOutlinedIcon
             className={styles["menu-item-icon"]}
-            aria-hidden="true"
           />
           {t("navbar.myProfileImage")}
         </MenuItem>
@@ -72,7 +71,6 @@ export function ProfileMenuContent({
           >
             <PaletteOutlinedIcon
               className={styles["menu-item-icon"]}
-              aria-hidden="true"
             />
             {t("preferences.dressing")}
           </MenuItem>
@@ -89,7 +87,6 @@ export function ProfileMenuContent({
           >
             <AdminPanelSettingsOutlinedIcon
               className={styles["menu-item-icon"]}
-              aria-hidden="true"
             />
             Administration
           </MenuItem>
@@ -102,7 +99,6 @@ export function ProfileMenuContent({
         >
           <LogoutOutlinedIcon
             className={styles["menu-item-icon"]}
-            aria-hidden="true"
           />
           {t("common.logout")}
         </MenuItem>

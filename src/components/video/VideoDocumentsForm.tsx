@@ -139,7 +139,7 @@ export function VideoDocumentsForm({ videoId }: VideoDocumentsFormProps) {
                   onClick={() => handleDelete(doc.id)}
                   disabled={isDeleting}
                 >
-                  <DeleteOutlineIcon aria-hidden="true" />
+                  <DeleteOutlineIcon />
                 </IconButton>
               </ListItemSecondaryAction>
             </ListItem>

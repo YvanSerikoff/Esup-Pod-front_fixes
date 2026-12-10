@@ -385,7 +385,7 @@ export default function BulkActionsBar({
                       arrow
                     >
                       <span className={styles.bulkEncodingWarning}>
-                        <WarningAmberIcon aria-hidden="true" fontSize="small" />
+                        <WarningAmberIcon fontSize="small" />
                         {t("pending.encoding")}
                       </span>
                     </Tooltip>
@@ -393,7 +393,7 @@ export default function BulkActionsBar({
                 </div>
               ) : (
                 <span className={styles.bulkSelectionPrompt}>
-                  <InfoOutlinedIcon aria-hidden="true" fontSize="small" />
+                  <InfoOutlinedIcon fontSize="small" />
                   {t("bulk.checkVideosPrompt")}
                 </span>
               )}
@@ -414,9 +414,9 @@ export default function BulkActionsBar({
                     {t("bulk.chooseAction")}
                   </Typography>
                   {dropdownOpen ? (
-                    <ExpandLessIcon aria-hidden="true" fontSize="small" />
+                    <ExpandLessIcon fontSize="small" />
                   ) : (
-                    <ExpandMoreIcon aria-hidden="true" fontSize="small" />
+                    <ExpandMoreIcon fontSize="small" />
                   )}
                 </ListItemButton>
 
@@ -482,7 +482,6 @@ export default function BulkActionsBar({
                                     >
                                       {!opt.enabled && (
                                         <LockIcon
-                                          aria-hidden="true"
                                           className={styles.bulkMenuLockIcon}
                                         />
                                       )}
@@ -551,7 +550,7 @@ export default function BulkActionsBar({
           {selectedAction === "delete" && (
             <Alert
               severity="warning"
-              icon={<WarningAmberIcon aria-hidden="true" />}
+              icon={<WarningAmberIcon />}
             >
               {t.rich("bulk.deleteVideosWarning", {
                 count,
@@ -848,9 +847,9 @@ export default function BulkActionsBar({
           variant="filled"
           icon={
             toast.severity === "success" ? (
-              <CheckCircleOutlineIcon aria-hidden="true" />
+              <CheckCircleOutlineIcon />
             ) : (
-              <ErrorOutlineIcon aria-hidden="true" />
+              <ErrorOutlineIcon />
             )
           }
           className={styles.bulkToast}

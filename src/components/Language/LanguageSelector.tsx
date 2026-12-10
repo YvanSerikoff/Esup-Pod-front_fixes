@@ -45,13 +45,11 @@ export function LanguageSelector({ className }: LanguageSelectorProps) {
         aria-label={t("common.changeLanguage")}
         startIcon={
           <LanguageIcon
-            aria-hidden="true"
             className={styles["language-icon"]}
           />
         }
         endIcon={
           <ExpandMoreIcon
-            aria-hidden="true"
             className={styles["language-expand-icon"]}
           />
         }
@@ -86,7 +84,6 @@ export function LanguageSelector({ className }: LanguageSelectorProps) {
               <span>{loc.label}</span>
               {isSelected && (
                 <CheckIcon
-                  aria-hidden="true"
                   className={styles["language-selected-icon"]}
                 />
               )}

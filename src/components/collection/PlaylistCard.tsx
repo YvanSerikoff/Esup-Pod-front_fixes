@@ -99,7 +99,6 @@ export default function PlaylistCard({
             <Box className={styles.playlistMetadataRow}>
               <Box className={styles.metadataItem}>
                 <VideoLibraryIcon
-                  aria-hidden="true"
                   fontSize="small"
                   className={styles.metadataIcon}
                 />

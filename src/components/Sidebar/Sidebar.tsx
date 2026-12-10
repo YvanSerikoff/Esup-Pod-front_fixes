@@ -126,7 +126,7 @@ const SideBar = () => {
           onClick={handleFixSidebar}
           aria-label={t("sidebar.closeMenu")}
         >
-          <CloseIcon aria-hidden="true" />
+          <CloseIcon />
         </Button>
       )}
 

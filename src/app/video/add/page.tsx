@@ -267,7 +267,6 @@ export default function AddVideo() {
               onClick={() => setIsEmptyModalOpen(true)}
             >
               <NoteAddIcon
-                aria-hidden="true"
                 fontSize="small"
                 className={styles["create-empty-icon"]}
               />
@@ -287,7 +286,6 @@ export default function AddVideo() {
       >
         <DialogTitle className={styles["empty-record-dialog-title"]}>
           <NoteAddIcon
-            aria-hidden="true"
             className={styles["empty-record-dialog-icon"]}
           />
           {t("a11y.createEmptyRecord")}

@@ -172,7 +172,7 @@ export default function PlaylistPage() {
                 size="small"
                 onClick={handleStartPlaylist}
               >
-                <PlayArrowIcon aria-hidden="true" />
+                <PlayArrowIcon/>
                 {t("favorites.startPlaylist")}
               </Button>
               {isOwner && (

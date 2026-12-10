@@ -154,13 +154,11 @@ export default function FilterDropdown({
 
         {open ? (
           <ExpandLessIcon
-            aria-hidden="true"
             fontSize="small"
             className={`${styles["filter-chevron"]} ${selectedCount > 0 ? styles["filter-chevron-active"] : ""}`}
           />
         ) : (
           <ExpandMoreIcon
-            aria-hidden="true"
             fontSize="small"
             className={`${styles["filter-chevron"]} ${selectedCount > 0 ? styles["filter-chevron-active"] : ""}`}
           />
@@ -208,7 +206,7 @@ export default function FilterDropdown({
                       InputProps={{
                         startAdornment: (
                           <InputAdornment position="start">
-                            <SearchIcon aria-hidden="true" fontSize="small" />
+                            <SearchIcon fontSize="small" />
                           </InputAdornment>
                         ),
                         endAdornment: loading ? (
@@ -237,10 +235,10 @@ export default function FilterDropdown({
                           ) : (
                             <Checkbox
                               checkedIcon={
-                                <RadioButtonCheckedIcon aria-hidden="true" />
+                                <RadioButtonCheckedIcon />
                               }
                               icon={
-                                <RadioButtonUncheckedIcon aria-hidden="true" />
+                                <RadioButtonUncheckedIcon />
                               }
                               checked={selectedValues.includes(option.value)}
                               onChange={() => handleToggle(option.value)}

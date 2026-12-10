@@ -92,7 +92,6 @@ const FilterChip = ({
       {label}
     </Typography>
     <CloseIcon
-      aria-hidden="true"
       fontSize="small"
       className={styles["filter-chip-close"]}
     />
@@ -190,7 +189,7 @@ export default function CollectionFilters({
           InputProps={{
             startAdornment: (
               <InputAdornment position="start">
-                <SearchIcon aria-hidden="true" fontSize="small" />
+                <SearchIcon fontSize="small" />
               </InputAdornment>
             ),
           }}

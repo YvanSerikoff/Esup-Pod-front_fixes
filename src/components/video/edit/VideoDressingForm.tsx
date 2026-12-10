@@ -74,7 +74,7 @@ function CreateDressingPanel({ onBack, onCreated }: CreatePanelProps) {
         onClick={onBack}
         className={styles.dressingBackButton}
       >
-        <ArrowBackIcon aria-hidden="true" fontSize="small" />
+        <ArrowBackIcon fontSize="small" />
         {t("common.selectionReturn")}
       </button>
 
@@ -82,7 +82,6 @@ function CreateDressingPanel({ onBack, onCreated }: CreatePanelProps) {
         <div className={styles.dressingSectionHeader}>
           <div className={styles.dressingCreateIconCircle}>
             <AddCircleOutlineIcon
-              aria-hidden="true"
               className={styles.dressingPrimaryIcon}
             />
           </div>
@@ -172,7 +171,7 @@ function CreateDressingPanel({ onBack, onCreated }: CreatePanelProps) {
               className={styles.dressingWhiteProgress}
             />
           ) : (
-            <CheckCircleOutlineIcon aria-hidden="true" fontSize="small" />
+            <CheckCircleOutlineIcon fontSize="small" />
           )}
           {saving ? t("videoDressing.creation") : t("videoDressing.create")}
         </button>
@@ -253,7 +252,6 @@ export default function VideoDressingForm({ video, onDressingUpdated }: Props) {
         <div className={styles.dressingMainSectionHeader}>
           <div className={styles.dressingMainIconCircle}>
             <StyleIcon
-              aria-hidden="true"
               className={styles.dressingPrimaryIcon}
             />
           </div>
@@ -274,7 +272,7 @@ export default function VideoDressingForm({ video, onDressingUpdated }: Props) {
           onClick={() => setView("create")}
           className={styles.dressingHeaderCreateButton}
         >
-          <AddCircleOutlineIcon aria-hidden="true" fontSize="small" />
+          <AddCircleOutlineIcon fontSize="small" />
           {t("videoDressing.create")}
         </button>
       </div>
@@ -287,7 +285,7 @@ export default function VideoDressingForm({ video, onDressingUpdated }: Props) {
           }`}
         >
           {msg.ok ? (
-            <CheckCircleOutlineIcon aria-hidden="true" fontSize="small" />
+            <CheckCircleOutlineIcon fontSize="small" />
           ) : null}
           {msg.text}
         </div>
@@ -304,7 +302,7 @@ export default function VideoDressingForm({ video, onDressingUpdated }: Props) {
         </div>
       ) : dressings.length === 0 ? (
         <div className={styles.dressingEmpty}>
-          <StyleIcon aria-hidden="true" className={styles.dressingEmptyIcon} />
+          <StyleIcon className={styles.dressingEmptyIcon} />
           <p className={styles.dressingEmptyText}>
             {t("videoDressing.noDressing")}
           </p>
@@ -313,7 +311,7 @@ export default function VideoDressingForm({ video, onDressingUpdated }: Props) {
             onClick={() => setView("create")}
             className={styles.dressingEmptyCreateButton}
           >
-            <AddCircleOutlineIcon aria-hidden="true" fontSize="small" />
+            <AddCircleOutlineIcon fontSize="small" />
             {t("videoDressing.create")}
           </button>
         </div>
@@ -327,7 +325,6 @@ export default function VideoDressingForm({ video, onDressingUpdated }: Props) {
           >
             <div className={styles.dressingCardRow}>
               <DeleteOutlineIcon
-                aria-hidden="true"
                 className={styles.dressingMutedIcon}
               />
               <span className={styles.dressingNoneLabel}>
@@ -347,7 +344,6 @@ export default function VideoDressingForm({ video, onDressingUpdated }: Props) {
               <div className={styles.dressingCardRow}>
                 <div className={styles.dressingSmallIconCircle}>
                   <PaletteIcon
-                    aria-hidden="true"
                     className={styles.dressingPaletteIcon}
                   />
                 </div>
@@ -365,7 +361,6 @@ export default function VideoDressingForm({ video, onDressingUpdated }: Props) {
                 </div>
                 {selectedDressingId === d.id && (
                   <CheckCircleOutlineIcon
-                    aria-hidden="true"
                     className={styles.dressingSelectedIcon}
                   />
                 )}

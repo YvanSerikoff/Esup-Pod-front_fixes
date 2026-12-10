@@ -92,7 +92,6 @@ const FilterChip = ({
       {label}
     </Typography>
     <CloseIcon
-      aria-hidden="true"
       fontSize="small"
       className={styles["filter-chip-close"]}
     />
@@ -285,7 +284,7 @@ export default function VideoFilters({
           InputProps={{
             startAdornment: (
               <InputAdornment position="start">
-                <SearchIcon aria-hidden="true" fontSize="small" />
+                <SearchIcon fontSize="small" />
               </InputAdornment>
             ),
           }}
@@ -358,7 +357,6 @@ export default function VideoFilters({
             className={styles["advanced-badge"]}
           >
             <TuneIcon
-              aria-hidden="true"
               fontSize="small"
               className={styles["filter-control-icon"]}
             />
@@ -372,13 +370,11 @@ export default function VideoFilters({
           </Typography>
           {showAdvanced ? (
             <ExpandLessIcon
-              aria-hidden="true"
               fontSize="small"
               className={styles["filter-control-icon"]}
             />
           ) : (
             <ExpandMoreIcon
-              aria-hidden="true"
               fontSize="small"
               className={styles["filter-control-icon"]}
             />

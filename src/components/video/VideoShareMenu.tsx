@@ -78,20 +78,20 @@ export default function VideoShareMenu({ video, className }: Props) {
   const getIcon = (iconName: string) => {
     const name = iconName.toLowerCase();
     if (name.includes("x") || name.includes("twitter"))
-      return <XIcon aria-hidden="true" fontSize="small" />;
+      return <XIcon fontSize="small" />;
     if (name.includes("facebook"))
-      return <FacebookIcon aria-hidden="true" fontSize="small" />;
+      return <FacebookIcon fontSize="small" />;
     if (name.includes("linkedin"))
-      return <LinkedInIcon aria-hidden="true" fontSize="small" />;
+      return <LinkedInIcon   fontSize="small" />;
     if (name.includes("whatsapp"))
-      return <WhatsAppIcon aria-hidden="true" fontSize="small" />;
-    return <LanguageIcon aria-hidden="true" fontSize="small" />;
+      return <WhatsAppIcon fontSize="small" />;
+    return <LanguageIcon fontSize="small" />;
   };
 
   return (
     <>
       <button className={className} onClick={handleClick} type="button">
-        <ShareIcon aria-hidden="true" fontSize="small" />{" "}
+        <ShareIcon fontSize="small" />{" "}
         {isCopied ? `${t("videoPage.linkCopied")}` : `${t("videoPage.share")}`}
       </button>
 
@@ -103,7 +103,7 @@ export default function VideoShareMenu({ video, className }: Props) {
       >
         <MenuItem onClick={handleCopyLink}>
           <ListItemIcon>
-            <ContentCopyIcon aria-hidden="true" fontSize="small" />
+            <ContentCopyIcon fontSize="small" />
           </ListItemIcon>
           <ListItemText>{t("videoPage.copyLink")}</ListItemText>
         </MenuItem>

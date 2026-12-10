@@ -67,7 +67,6 @@ export function PreferencesMenu() {
       <Tooltip title={t("preferences.settingsHeader")} arrow>
         <IconButton
           onClick={handleClick}
-          aria-hidden="true"
           aria-label={t("preferences.settingsHeader")}
           aria-controls={open ? "preferences-menu" : undefined}
           aria-expanded={open ? "true" : undefined}
@@ -75,7 +74,6 @@ export function PreferencesMenu() {
           className={styles["preferences-button"]}
         >
           <SettingsIcon
-            aria-hidden="true"
             className={styles["preferences-icon"]}
           />
         </IconButton>
@@ -101,12 +99,10 @@ export function PreferencesMenu() {
         >
           {isDark ? (
             <LightModeOutlinedIcon
-              aria-hidden="true"
               className={styles["preferences-sun-icon"]}
             />
           ) : (
             <DarkModeOutlinedIcon
-              aria-hidden="true"
               className={styles["preferences-icon"]}
             />
           )}
@@ -130,7 +126,6 @@ export function PreferencesMenu() {
           className={styles["preferences-menu-item"]}
         >
           <SettingsIcon
-            aria-hidden="true"
             className={styles["preferences-icon"]}
           />
           <Typography variant="body2" fontWeight={500}>
@@ -212,7 +207,6 @@ export function AuthMenu({
           <IconButton
             onClick={handleClickMenu}
             size="small"
-            aria-hidden="true"
             aria-controls={openMenu ? "account-menu" : undefined}
             aria-expanded={openMenu ? "true" : undefined}
             aria-label={t("navbar.openProfileMenu")}
@@ -309,9 +303,9 @@ export default function Navbar() {
                 className={styles["navbar-button-menu"]}
               >
                 {sidebarOpen ? (
-                  <MenuOpenIcon aria-hidden="true" />
+                  <MenuOpenIcon/>
                 ) : (
-                  <MenuIcon aria-hidden="true" />
+                  <MenuIcon/>
                 )}
               </button>
             </div>
@@ -361,7 +355,7 @@ export default function Navbar() {
               <div className={styles["navbar-add-video"]}>
                 <Button
                   className={styles["navbar-button"]}
-                  icon={<AddCircleOutlineIcon aria-hidden="true" />}
+                  icon={<AddCircleOutlineIcon />}
                   iconPosition="right"
                   variant="primary"
                   size="medium"

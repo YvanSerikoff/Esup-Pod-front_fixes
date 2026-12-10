@@ -135,19 +135,19 @@ export function getVideoGridColumns(
               <Tooltip
                 title={tr("table.pendingEncoding", "Video awaiting encoding")}
               >
-                <PauseCircleFilledIcon aria-hidden="true" color="warning" />
+                <PauseCircleFilledIcon color="warning" />
               </Tooltip>
             )}
             {row.statusEncoding == "ER" && (
               <Tooltip title={tr("table.encodingError", "Encoding error")}>
-                <ErrorIcon aria-hidden="true" color="error" />
+                <ErrorIcon color="error" />
               </Tooltip>
             )}
             {row.statusEncoding == "DO" && (
               <Tooltip
                 title={tr("table.encodingCompleted", "Encoding completed")}
               >
-                <CheckCircleOutlinedIcon aria-hidden="true" color="success" />
+                <CheckCircleOutlinedIcon color="success" />
               </Tooltip>
             )}
             {row.statusEncoding == "DR" && (

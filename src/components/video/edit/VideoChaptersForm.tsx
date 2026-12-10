@@ -240,9 +240,9 @@ export default function VideoChaptersForm({ video }: Props) {
                 title={isPlaying ? t("common.pause") : t("common.play")}
               >
                 {isPlaying ? (
-                  <PauseIcon aria-hidden="true" />
+                  <PauseIcon />
                 ) : (
-                  <PlayArrowIcon aria-hidden="true" />
+                  <PlayArrowIcon />
                 )}
               </button>
 
@@ -262,7 +262,7 @@ export default function VideoChaptersForm({ video }: Props) {
                 className={styles.chapterCaptureButton}
                 title={t("chapters.captureTooltip")}
               >
-                <FlagIcon aria-hidden="true" fontSize="small" />
+                <FlagIcon fontSize="small" />
                 {t("chapters.captureMoment")}
               </button>
             </div>
@@ -271,7 +271,6 @@ export default function VideoChaptersForm({ video }: Props) {
           /* NOT ENCODED YET */
           <div className={styles.chapterUnavailable}>
             <BookmarksIcon
-              aria-hidden="true"
               className={styles.chapterUnavailableIcon}
             />
             <span className={styles.chapterUnavailableTitle}>
@@ -288,7 +287,6 @@ export default function VideoChaptersForm({ video }: Props) {
       <div className={styles.chapterList}>
         <div className={styles.chapterListHeader}>
           <BookmarksIcon
-            aria-hidden="true"
             className={styles.chapterListIcon}
           />
           <span className={styles.chapterListTitle}>
@@ -340,7 +338,7 @@ export default function VideoChaptersForm({ video }: Props) {
                   className={styles.chapterDeleteButton}
                   title={t("chapters.deleteChapter")}
                 >
-                  <DeleteOutlineIcon aria-hidden="true" fontSize="small" />
+                  <DeleteOutlineIcon fontSize="small" />
                 </button>
               </div>
             ))}
@@ -351,7 +349,7 @@ export default function VideoChaptersForm({ video }: Props) {
       {/* ── ADD CHAPTER FORM ────────────────────────────────────── */}
       <div className={styles.chapterAddPanel}>
         <p className={styles.chapterAddHeading}>
-          <AddIcon aria-hidden="true" fontSize="small" />
+          <AddIcon fontSize="small" />
           {t("chapters.addTitle")}
         </p>
 
@@ -395,7 +393,7 @@ export default function VideoChaptersForm({ video }: Props) {
               isSubmitting || !title.trim() ? styles.chapterSubmitDisabled : ""
             }`}
           >
-            <AddIcon aria-hidden="true" fontSize="small" />
+            <AddIcon fontSize="small" />
             {t("common.add")}
           </button>
         </form>

@@ -24,7 +24,7 @@ export function SearchForm() {
   return (
     <form onSubmit={handleSubmit} className={styles["search-form"]}>
       <div className={styles["search-container"]}>
-        <SearchIcon aria-hidden="true" className={styles["search-icon"]} />
+        <SearchIcon className={styles["search-icon"]} />
         <InputBase
           className={styles["search-input-base"]}
           value={query}
@@ -38,7 +38,7 @@ export function SearchForm() {
             onClick={() => setQuery("")}
             className={styles["search-clear-button"]}
           >
-            <ClearIcon aria-hidden="true" fontSize="small" />
+            <ClearIcon fontSize="small" />
           </IconButton>
         )}
       </div>

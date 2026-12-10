@@ -223,14 +223,14 @@ export default function EditVideo() {
   const MOBILE_STEPS = [
     {
       label: ALL_STEPS[0],
-      icon: <UploadFileIcon aria-hidden="true" />,
+      icon: <UploadFileIcon/>,
       index: 0,
     },
-    { label: ALL_STEPS[1], icon: <ListAltIcon aria-hidden="true" />, index: 1 },
-    { label: ALL_STEPS[2], icon: <TuneIcon aria-hidden="true" />, index: 2 },
+    { label: ALL_STEPS[1], icon: <ListAltIcon />, index: 1 },
+    { label: ALL_STEPS[2], icon: <TuneIcon />, index: 2 },
     {
       label: ALL_STEPS[3],
-      icon: <VisibilityIcon aria-hidden="true" />,
+      icon: <VisibilityIcon />,
       index: 3,
     },
   ];
@@ -916,7 +916,7 @@ export default function EditVideo() {
             disabled={!sourceFile || sourceUploading}
             onClick={handleSourceChange}
           >
-            <SwitchVideoIcon aria-hidden="true" fontSize="small" />
+            <SwitchVideoIcon fontSize="small" />
             {sourceUploading
               ? t("common.loading")
               : t("videoEdit.addVideoFileBtn")}
@@ -1108,7 +1108,7 @@ export default function EditVideo() {
                   htmlFor="thumbnail-input"
                   className={styles["vignette-overlay-btn"]}
                 >
-                  <UploadFileIcon aria-hidden="true" fontSize="small" />{" "}
+                  <UploadFileIcon fontSize="small" />{" "}
                   {t("videoEdit.changeBtn")}
                 </label>
                 <button
@@ -1116,7 +1116,7 @@ export default function EditVideo() {
                   className={`${styles["vignette-overlay-btn"]} ${styles["vignette-overlay-btn-danger"]}`}
                   onClick={removeThumbnail}
                 >
-                  <DeleteOutlineIcon aria-hidden="true" fontSize="small" />{" "}
+                  <DeleteOutlineIcon fontSize="small" />{" "}
                   {t("videoEdit.deleteBtn")}
                 </button>
               </div>
@@ -1128,7 +1128,6 @@ export default function EditVideo() {
             >
               <div className={styles["vignette-empty-icon"]}>
                 <UploadFileIcon
-                  aria-hidden="true"
                   className={styles["vignette-upload-icon"]}
                 />
               </div>
@@ -1467,7 +1466,7 @@ export default function EditVideo() {
                 disabled={!video}
                 onClick={() => setSubtitlesModalOpen(true)}
               >
-                <SubtitlesIcon aria-hidden="true" fontSize="small" />{" "}
+                <SubtitlesIcon fontSize="small" />{" "}
                 {t("videoEdit.subtitlesTitle")}
               </button>
             </div>
@@ -1490,7 +1489,7 @@ export default function EditVideo() {
                 disabled={!video}
                 onClick={() => setDocumentsModalOpen(true)}
               >
-                <AttachFileIcon aria-hidden="true" fontSize="small" />{" "}
+                <AttachFileIcon fontSize="small" />{" "}
                 {t("videoEdit.documentsTitle")}
               </button>
             </div>
@@ -1513,7 +1512,7 @@ export default function EditVideo() {
                 disabled={!video}
                 onClick={() => setContributorsModalOpen(true)}
               >
-                <GroupIcon aria-hidden="true" fontSize="small" />{" "}
+                <GroupIcon fontSize="small" />{" "}
                 {t("videoEdit.contributorsTitle")}
               </button>
             </div>
@@ -1538,7 +1537,7 @@ export default function EditVideo() {
                 disabled={!hasEncodedSource}
                 onClick={() => setChaptersModalOpen(true)}
               >
-                <BookmarksIcon aria-hidden="true" fontSize="small" />{" "}
+                <BookmarksIcon fontSize="small" />{" "}
                 {t("videoEdit.chaptersTitle")}
               </button>
             </div>
@@ -1564,7 +1563,7 @@ export default function EditVideo() {
                   disabled={!hasEncodedSource}
                   onClick={() => setDressingModalOpen(true)}
                 >
-                  <StyleIcon aria-hidden="true" fontSize="small" />{" "}
+                  <StyleIcon fontSize="small" />{" "}
                   {t("videoEdit.dressingTitle")}
                 </button>
               </div>
@@ -1590,7 +1589,7 @@ export default function EditVideo() {
                 disabled={!hasEncodedSource}
                 onClick={() => router.push(`/video/edit/${getVideoSlug}/trim`)}
               >
-                <ContentCutIcon aria-hidden="true" fontSize="small" />{" "}
+                <ContentCutIcon fontSize="small" />{" "}
                 {t("videoEdit.trimTitle")}
               </button>
             </div>
@@ -1614,7 +1613,6 @@ export default function EditVideo() {
         {!hasSource && (
           <div className={styles["no-source-notice"]}>
             <PriorityHighIcon
-              aria-hidden="true"
               className={styles["no-source-notice-icon"]}
             />
             <span>{t("videoEdit.noSourceDraftNotice")}</span>
@@ -1630,7 +1628,6 @@ export default function EditVideo() {
           >
             <span>{t("videoEdit.restrictionsHeader")}</span>
             <ExpandMoreIcon
-              aria-hidden="true"
               className={`${styles["expand-icon"]} ${restrictionExpanded ? styles.expanded : ""}`}
             />
           </button>
@@ -1772,7 +1769,6 @@ export default function EditVideo() {
               <span>{t("videoEdit.diffusionTitle")}</span>
             </div>
             <ExpandMoreIcon
-              aria-hidden="true"
               className={`${styles["expand-icon"]} ${diffusionExpanded ? styles.expanded : ""}`}
             />
           </button>
@@ -1843,7 +1839,6 @@ export default function EditVideo() {
               <span>{t("videoEdit.advancedOptionsTitle")}</span>
             </div>
             <ExpandMoreIcon
-              aria-hidden="true"
               className={`${styles["expand-icon"]} ${advancedExpanded ? styles.expanded : ""}`}
             />
           </button>
@@ -1909,7 +1904,6 @@ export default function EditVideo() {
             ) : (
               <div className={styles["live-card-media-placeholder"]}>
                 <OndemandVideoIcon
-                  aria-hidden="true"
                   className={styles["live-card-placeholder-icon"]}
                 />
               </div>
@@ -2042,7 +2036,7 @@ export default function EditVideo() {
                 className="action-pill-btn primary"
                 disabled={isSubmitting}
               >
-                <SaveIcon aria-hidden="true" fontSize="small" />{" "}
+                <SaveIcon fontSize="small" />{" "}
                 {t("videoEdit.save")}
               </button>
             </div>
@@ -2056,7 +2050,7 @@ export default function EditVideo() {
             <span className={styles["mobile-video-title"]}>{video?.title}</span>
             {config?.video?.show_views !== false && video?.views != null && (
               <span className={styles["mobile-video-views"]}>
-                <VisibilityIcon aria-hidden="true" fontSize="small" />{" "}
+                <VisibilityIcon fontSize="small" />{" "}
                 {video?.views}
               </span>
             )}
@@ -2083,7 +2077,6 @@ export default function EditVideo() {
                   </span>
                   <span>{step.label}</span>
                   <ChevronRightIcon
-                    aria-hidden="true"
                     className={styles["mobile-menu-item-chevron"]}
                   />
                 </button>
@@ -2096,7 +2089,7 @@ export default function EditVideo() {
                 className={styles["mobile-back-btn"]}
                 onClick={() => setMobilePanelIndex(null)}
               >
-                <ChevronLeftIcon aria-hidden="true" fontSize="small" />
+                <ChevronLeftIcon fontSize="small" />
                 {MOBILE_STEPS.find((s) => s.index === mobilePanelIndex)
                   ?.label ?? t("common.back")}
               </button>
@@ -2149,7 +2142,6 @@ export default function EditVideo() {
         >
           <DialogTitle className={styles["modal-title"]}>
             <BookmarksIcon
-              aria-hidden="true"
               className={styles["modal-title-icon"]}
             />
             {t("videoEdit.chaptersDialogTitle")}
@@ -2179,7 +2171,6 @@ export default function EditVideo() {
         >
           <DialogTitle className={styles["modal-title"]}>
             <StyleIcon
-              aria-hidden="true"
               className={styles["modal-title-icon"]}
             />
             {t("videoEdit.dressingTitle")}
@@ -2214,7 +2205,6 @@ export default function EditVideo() {
         >
           <DialogTitle className={styles["modal-title"]}>
             <SubtitlesIcon
-              aria-hidden="true"
               className={styles["modal-title-icon"]}
             />
             {t("videoEdit.subtitlesTitle")}
@@ -2343,7 +2333,6 @@ export default function EditVideo() {
         >
           <DialogTitle className={styles["modal-title"]}>
             <AttachFileIcon
-              aria-hidden="true"
               className={styles["modal-title-icon"]}
             />
             {t("videoEdit.documentsTitle")}
@@ -2373,7 +2362,6 @@ export default function EditVideo() {
         >
           <DialogTitle className={styles["modal-title"]}>
             <GroupIcon
-              aria-hidden="true"
               className={styles["modal-title-icon"]}
             />
             {t("videoEdit.contributorsTitle")}
@@ -2406,7 +2394,6 @@ export default function EditVideo() {
         >
           <DialogTitle className={styles["modal-title"]}>
             <SwitchVideoIcon
-              aria-hidden="true"
               className={styles["modal-title-icon"]}
             />
             {t("videoEdit.changeSourceTitle")}
@@ -2501,7 +2488,7 @@ export default function EditVideo() {
                 onClick={handleDuplicate}
                 disabled={isDuplicating}
               >
-                <FileCopyIcon aria-hidden="true" fontSize="small" />{" "}
+                <FileCopyIcon fontSize="small" />{" "}
                 {isDuplicating
                   ? t("videoAction.duplicating")
                   : t("videoEdit.duplicate")}
@@ -2512,7 +2499,7 @@ export default function EditVideo() {
               className="action-pill-btn primary"
               disabled={isSubmitting}
             >
-              <SaveIcon aria-hidden="true" fontSize="small" />{" "}
+              <SaveIcon fontSize="small" />{" "}
               {t("videoEdit.save")}
             </button>
             <button
@@ -2522,7 +2509,7 @@ export default function EditVideo() {
                 openConfirmLeave(() => router.push(`/video/${getVideoSlug}`))
               }
             >
-              <CloseIcon aria-hidden="true" fontSize="small" />{" "}
+              <CloseIcon fontSize="small" />{" "}
               {t("videoEdit.quit")}
             </button>
           </div>
@@ -2600,12 +2587,10 @@ export default function EditVideo() {
                     <div className={styles["stepper-dot"]}>
                       {isError ? (
                         <PriorityHighIcon
-                          aria-hidden="true"
                           className={styles["stepper-status-icon"]}
                         />
                       ) : isCompleted && !isActive ? (
                         <CheckIcon
-                          aria-hidden="true"
                           className={styles["stepper-status-icon"]}
                         />
                       ) : (
@@ -2733,7 +2718,6 @@ export default function EditVideo() {
       >
         <DialogTitle className={styles["modal-title"]}>
           <BookmarksIcon
-            aria-hidden="true"
             className={styles["modal-title-icon"]}
           />
           {t("videoEdit.chaptersDialogTitle")}
@@ -2763,7 +2747,6 @@ export default function EditVideo() {
       >
         <DialogTitle className={styles["modal-title"]}>
           <StyleIcon
-            aria-hidden="true"
             className={styles["modal-title-icon"]}
           />
           {t("videoEdit.dressingTitle")}
@@ -2798,7 +2781,6 @@ export default function EditVideo() {
       >
         <DialogTitle className={styles["modal-title"]}>
           <SubtitlesIcon
-            aria-hidden="true"
             className={styles["modal-title-icon"]}
           />
           {t("videoEdit.subtitlesTitle")}
@@ -2929,7 +2911,6 @@ export default function EditVideo() {
       >
         <DialogTitle className={styles["modal-title"]}>
           <AttachFileIcon
-            aria-hidden="true"
             className={styles["modal-title-icon"]}
           />
           {t("videoEdit.documentsTitle")}
@@ -2959,7 +2940,6 @@ export default function EditVideo() {
       >
         <DialogTitle className={styles["modal-title"]}>
           <GroupIcon
-            aria-hidden="true"
             className={styles["modal-title-icon"]}
           />
           {t("videoEdit.contributorsTitle")}
@@ -2992,7 +2972,6 @@ export default function EditVideo() {
       >
         <DialogTitle className={styles["modal-title"]}>
           <SwitchVideoIcon
-            aria-hidden="true"
             className={styles["modal-title-icon"]}
           />
           {t("videoEdit.changeSourceTitle")}

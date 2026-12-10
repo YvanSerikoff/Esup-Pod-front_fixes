@@ -68,14 +68,13 @@ export default function VideoCardActionMenu({
       <IconButton
         onClick={handleClick}
         size="small"
-        aria-hidden="true"
         aria-label={t("a11y.videoActions")}
         aria-controls={open ? "video-action-menu" : undefined}
         aria-haspopup="true"
         aria-expanded={open ? "true" : undefined}
         className={styles.videoActionTrigger}
       >
-        <MoreVertIcon aria-hidden="true" fontSize="small" />
+        <MoreVertIcon fontSize="small" />
       </IconButton>
 
       <Menu
@@ -100,10 +99,9 @@ export default function VideoCardActionMenu({
             className={styles.videoActionMenuItem}
           >
             <ListItemIcon
-              aria-hidden="true"
               className={styles.videoActionItemIcon}
             >
-              <EditIcon aria-hidden="true" fontSize="small" />
+              <EditIcon fontSize="small" />
             </ListItemIcon>
             {t("videoAction.edit")}
           </MenuItem>
@@ -116,10 +114,9 @@ export default function VideoCardActionMenu({
             className={styles.videoActionMenuItem}
           >
             <ListItemIcon
-              aria-hidden="true"
               className={styles.videoActionItemIcon}
             >
-              <ContentCopyIcon aria-hidden="true" fontSize="small" />
+              <ContentCopyIcon fontSize="small" />
             </ListItemIcon>
             {isDuplicating
               ? t("videoAction.duplicating")
@@ -137,10 +134,9 @@ export default function VideoCardActionMenu({
             className={styles.videoActionDeleteItem}
           >
             <ListItemIcon
-              aria-hidden="true"
               className={styles.videoActionDeleteIcon}
             >
-              <DeleteForeverIcon aria-hidden="true" fontSize="small" />
+              <DeleteForeverIcon fontSize="small" />
             </ListItemIcon>
             {t("videoAction.delete")}
           </MenuItem>

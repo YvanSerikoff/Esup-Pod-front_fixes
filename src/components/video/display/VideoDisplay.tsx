@@ -176,7 +176,7 @@ export default function VideosDisplay({
               size="small"
               variant="text"
               startIcon={
-                <ArrowUpwardIcon aria-hidden="true" fontSize="small" />
+                <ArrowUpwardIcon fontSize="small" />
               }
               onClick={handleScrollToTop}
               className={styles.scrollTopBtn}

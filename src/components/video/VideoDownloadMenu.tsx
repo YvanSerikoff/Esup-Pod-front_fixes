@@ -66,7 +66,7 @@ export default function VideoDownloadMenu({
   return (
     <>
       <button className={className} onClick={handleClick} type="button">
-        <DownloadIcon aria-hidden="true" fontSize="small" />{" "}
+        <DownloadIcon fontSize="small" />{" "}
         {t("videoPage.download")}
       </button>
 
@@ -83,7 +83,7 @@ export default function VideoDownloadMenu({
           {options.map((opt, idx) => (
             <MenuItem key={idx} onClick={() => handleSelectQuality(opt)}>
               <ListItemIcon>
-                <HighQualityIcon aria-hidden="true" fontSize="small" />
+                <HighQualityIcon fontSize="small" />
               </ListItemIcon>
               <ListItemText>{opt.label || opt.resolution}</ListItemText>
             </MenuItem>

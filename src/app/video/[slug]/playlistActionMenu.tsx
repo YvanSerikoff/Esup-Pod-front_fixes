@@ -189,7 +189,7 @@ export default function PlaylistActionMenu({
           aria-describedby={id}
           onClick={handlePlaylistButtonClick}
         >
-          <PlaylistAddIcon aria-hidden="true" fontSize="small" />{" "}
+          <PlaylistAddIcon fontSize="small" />{" "}
           {t("common.playlist")}
         </button>
 
@@ -200,13 +200,11 @@ export default function PlaylistActionMenu({
           {favorite ? (
             <FavoriteIcon
               fontSize="small"
-              aria-hidden="true"
               className={styles["favorite-icon"]}
             />
           ) : (
             <FavoriteBorderIcon
               fontSize="small"
-              aria-hidden="true"
               className={styles["favorite-icon"]}
             />
           )}
