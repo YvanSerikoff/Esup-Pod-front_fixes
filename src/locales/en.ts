@@ -294,11 +294,11 @@ export const en: TranslationKeys = {
 
   cursus: {
     "0": "Other",
-    L1: "Bachelor's Year 1",
-    L2: "Bachelor's Year 2",
-    L3: "Bachelor's Year 3",
-    M1: "Master's Year 1",
-    M2: "Master's Year 2",
+    L1: "Bachelor’s Year 1",
+    L2: "Bachelor’s Year 2",
+    L3: "Bachelor’s Year 3",
+    M1: "Master’s Year 1",
+    M2: "Master’s Year 2",
     D: "PhD",
   },
 

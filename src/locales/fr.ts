@@ -36,7 +36,7 @@ export const fr = {
     home: "Accueil",
     selectionReturn: "Retour à la sélection",
     goToMainContent: "Aller au contenu principal",
-    backToHomepage: "Retour à l'accueil",
+    backToHomepage: "Retour à l’accueil",
     tab: "Tableau de bord",
     commingSoon: "Fonctionnalité à venir",
     breadcrumb: "Fil d’Ariane",
@@ -133,7 +133,7 @@ export const fr = {
       "La page demandée n’existe pas ou n’a pas encore été configurée pour cette établissement.",
     formFieldsError:
       "{count, plural, =1 {Veuillez corriger le champ suivant : {fields}.} other {Veuillez corriger les # champs suivants : {fields}.}}",
-    savingFormError: "Erreur lors de l'enregistrement du formulaire",
+    savingFormError: "Erreur lors de l’enregistrement du formulaire",
     accessDenied: "Vous ne pouvez pas accéder à cette page",
 
     // Videos
@@ -151,7 +151,7 @@ export const fr = {
     // Pages & sections
     loadPage: "Erreur lors du chargement de la page",
     getBlocks: "Erreur lors de la récupération des blocs de mise en page.",
-    unableToSection: "Impossible de charger cette section de l'application",
+    unableToSection: "Impossible de charger cette section de l’application",
     unableToTheme: "Impossible de charger ce thème.",
 
     // Channels & themes
@@ -165,7 +165,7 @@ export const fr = {
     noKeywords: "Aucun mot-clé disponible pour le moment.",
 
     // Subtitles
-    addSubtitleError: "Erreur lors de l'ajout du sous-titre",
+    addSubtitleError: "Erreur lors de l’ajout du sous-titre",
     deleteSubtitleError: "Erreur lors de la suppression du sous-titre",
 
     // Playlists
@@ -173,24 +173,24 @@ export const fr = {
     loadPlaylists: "Erreur lors du chargement des playlists.",
     updatePlaylist: "Erreur lors de la modification de la playlist",
     deletePlaylist: "Erreur lors de la suppression de la playlist",
-    addVideoToPlaylist: "Erreur lors de l'ajout de la vidéo à la playlist",
+    addVideoToPlaylist: "Erreur lors de l’ajout de la vidéo à la playlist",
     deleteVideoFromPlaylist:
       "Erreur lors du retrait de la vidéo de la playlist",
 
     // Favorites
     loadFavorites: "Erreur lors du chargement des favoris",
-    addFavorite: "Erreur lors de l'ajout de la vidéo aux favoris",
+    addFavorite: "Erreur lors de l’ajout de la vidéo aux favoris",
     deleteFavorite: "Erreur lors de la suppression de la vidéo des favoris",
 
     // Comments & votes
     loadComments: "Erreur lors du chargement des commentaires",
-    addComment: "Erreur lors de l'ajout du commentaire",
+    addComment: "Erreur lors de l’ajout du commentaire",
     deleteComment: "Erreur lors de la suppression du commentaire",
-    addVote: "Erreur lors de l'ajout du vote",
+    addVote: "Erreur lors de l’ajout du vote",
 
     // Chapters
     loadChapters: "Erreur lors du chargement des chapitres",
-    addChapter: "Erreur lors de l'ajout du chapitre",
+    addChapter: "Erreur lors de l’ajout du chapitre",
     deleteChapter: "Erreur lors de la suppression du chapitre",
   },
   pending: {
@@ -274,7 +274,7 @@ export const fr = {
     intellectualPropertyWarning:
       "Attention ! Assurez-vous de respecter le code de la propriété intellectuelle avant de publier une vidéo :",
     intellectualPropertyAcknowledgement:
-      "J'atteste de respecter le code de la propriété intellectuelle en publiant ma vidéo.",
+      "J’atteste de respecter le code de la propriété intellectuelle en publiant ma vidéo.",
     publicationAuthorizations:
       "Je confirme que je dispose des autorisations nécessaires signées par les parties concernées par la publication de ce média, en ce compris le consentement relatif au droit à l’image et au traitement des données personnelles. Je certifie que l’ensemble des personnes concernées ont bénéficié d’une information complète relative au traitement de leurs données personnelles, conformément aux dispositions des articles 13 et 14 du RGPD.",
 
@@ -415,7 +415,7 @@ export const fr = {
     collectionIdsLabel:
       "Identifiants ou Slugs de collections à afficher (séparés par virgule)",
     collectionIdsPlaceholder: "ex. : 1, 5, actualites-2026",
-    collectionSortLabel: "Ordre d'affichage",
+    collectionSortLabel: "Ordre d’affichage",
     collectionSortTitle: "Titre (A-Z)",
     collectionSortCreated: "Date de création (Récents)",
 
@@ -539,7 +539,7 @@ export const fr = {
     deleteWarning:
       "Vous êtes sur le point de supprimer définitivement les vidéos sélectionnées.",
     deleteVideosWarning:
-      "Vous allez supprimer définitivement <strong>{count, plural, one {# vidéo} other {# vidéos}}</strong>. Cette action est <strong>irréversible</strong>.<encoding>⚠️ Attention : certaines vidéos sont actuellement en cours d'encodage.</encoding>",
+      "Vous allez supprimer définitivement <strong>{count, plural, one {# vidéo} other {# vidéos}}</strong>. Cette action est <strong>irréversible</strong>.<encoding>⚠️ Attention : certaines vidéos sont actuellement en cours d’encodage.</encoding>",
     deletePermanently: "Supprimer définitivement",
 
     // Licenses
@@ -620,9 +620,9 @@ export const fr = {
   videoDressing: {
     // Branding
     dressing: "Habillage de la vidéo",
-    title: "Titre de l'habillage",
-    unique: "Nom unique permettant d'identifier l'habillage",
-    loading: "Chargement de l'habillage…",
+    title: "Titre de l’habillage",
+    unique: "Nom unique permettant d’identifier l’habillage",
+    loading: "Chargement de l’habillage…",
     noDressing: "Aucun habillage disponible pour le moment.",
     noConfig: "Aucun élément configuré",
 
@@ -638,7 +638,7 @@ export const fr = {
     create: "Créer un nouvel habillage",
     creation: "Création…",
     successCreate: "Habillage appliqué avec succès",
-    errorUpdate: "Erreur lors de la mise à jour de l'habillage",
+    errorUpdate: "Erreur lors de la mise à jour de l’habillage",
   },
   videoPage: {
     // Actions
@@ -1078,7 +1078,7 @@ export const fr = {
     noWatermarks: "Vous n’avez pas encore envoyé de filigrane.",
     deleteConfirm: "Êtes-vous sûr de vouloir supprimer ce filigrane ?",
     loadError: "Erreur lors du chargement des filigranes.",
-    uploadError: "Erreur lors de l'upload de l'image",
+    uploadError: "Erreur lors de l’upload de l’image",
   },
 
   // === Page metadata ===
