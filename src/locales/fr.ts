@@ -101,7 +101,7 @@ export const fr = {
     descRequired: "La description est obligatoire.",
     permanentAction: "Cette action est définitive.",
     unsavedChangesLeaveConfirmation:
-      "Vous avez des modifications non enregistrées. Voulez-vous vraiment quitter cette page ?",
+      "Vous avez des modifications non enregistrées. Voulez-vous vraiment quitter cette page ?",
     unsavedChangesTitle: "Modifications non enregistrées",
 
     // Miscellaneous
@@ -132,7 +132,7 @@ export const fr = {
     notConfigured:
       "La page demandée n’existe pas ou n’a pas encore été configurée pour cette établissement.",
     formFieldsError:
-      "{count, plural, =1 {Veuillez corriger le champ suivant : {fields}.} other {Veuillez corriger les # champs suivants : {fields}.}}",
+      "{count, plural, =1 {Veuillez corriger le champ suivant : {fields}.} other {Veuillez corriger les # champs suivants : {fields}.}}",
     savingFormError: "Erreur lors de l’enregistrement du formulaire",
     accessDenied: "Vous ne pouvez pas accéder à cette page",
 
@@ -161,7 +161,7 @@ export const fr = {
       "Erreur lors de la récupération {count, plural, one {du thème} other {des thèmes}}",
 
     // Keywords
-    tagsLoadError: "Erreur lors du chargement des mots-clés : {error}",
+    tagsLoadError: "Erreur lors du chargement des mots-clés : {error}",
     noKeywords: "Aucun mot-clé disponible pour le moment.",
 
     // Subtitles
@@ -265,14 +265,14 @@ export const fr = {
     skipImportCreateEmpty: "Passer l’importation (Créer une fiche vide)",
     createEmptyRecord: "Créer une fiche vide",
     emptyRecordWarning:
-      "Vous vous apprêtez à créer une fiche vidéo sans fichier média source. Vous pourrez ajouter la vidéo source ultérieurement depuis l’étape <b>« Importation »</b> de la page d’édition.",
+      "Vous vous apprêtez à créer une fiche vidéo sans fichier média source. Vous pourrez ajouter la vidéo source ultérieurement depuis l’étape <b>« Importation »</b>de la page d’édition.",
     clearDescriptiveTitle: "Saisissez un titre clair et descriptif.",
 
     // Terms of use & intellectual property
     termsOfUse: "Conditions d’utilisation",
     acceptTermsRequired: "Veuillez accepter les conditions d’utilisation.",
     intellectualPropertyWarning:
-      "Attention ! Assurez-vous de respecter le code de la propriété intellectuelle avant de publier une vidéo :",
+      "Attention ! Assurez-vous de respecter le code de la propriété intellectuelle avant de publier une vidéo :",
     intellectualPropertyAcknowledgement:
       "J’atteste de respecter le code de la propriété intellectuelle en publiant ma vidéo.",
     publicationAuthorizations:
@@ -414,7 +414,7 @@ export const fr = {
     collectionTypeAll: "Toutes les collections",
     collectionIdsLabel:
       "Identifiants ou Slugs de collections à afficher (séparés par virgule)",
-    collectionIdsPlaceholder: "ex. : 1, 5, actualites-2026",
+    collectionIdsPlaceholder: "ex. : 1, 5, actualites-2026",
     collectionSortLabel: "Ordre d’affichage",
     collectionSortTitle: "Titre (A-Z)",
     collectionSortCreated: "Date de création (Récents)",
@@ -495,7 +495,7 @@ export const fr = {
     encodingInProgressTooltip:
       "Certaines vidéos sont en cours d’encodage. Les actions nécessitant l’encodage complet sont désactivées.",
     encodingWarning:
-      "Attention : certaines vidéos sont actuellement en cours d’encodage.",
+      "Attention : certaines vidéos sont actuellement en cours d’encodage.",
     errorBadge: "❌ Erreur",
     examplePlaceholder: "ex: cours, informatique, python",
 
@@ -539,7 +539,7 @@ export const fr = {
     deleteWarning:
       "Vous êtes sur le point de supprimer définitivement les vidéos sélectionnées.",
     deleteVideosWarning:
-      "Vous allez supprimer définitivement <strong>{count, plural, one {# vidéo} other {# vidéos}}</strong>. Cette action est <strong>irréversible</strong>.<encoding>⚠️ Attention : certaines vidéos sont actuellement en cours d’encodage.</encoding>",
+      "Vous allez supprimer définitivement <strong>{count, plural, one {# vidéo} other {# vidéos}}</strong>. Cette action est <strong>irréversible</strong>.<encoding>⚠️ Attention : certaines vidéos sont actuellement en cours d’encodage.</encoding>",
     deletePermanently: "Supprimer définitivement",
 
     // Licenses
@@ -573,13 +573,13 @@ export const fr = {
     actionError:
       "Une erreur est survenue lors de l’exécution de l’action groupée.",
     errorPublishNotEncoded:
-      "Impossible : une ou plusieurs vidéos sélectionnées ne sont pas encore encodées. Attendez la fin de l’encodage pour modifier le statut de publication.",
+      "Impossible : une ou plusieurs vidéos sélectionnées ne sont pas encore encodées. Attendez la fin de l’encodage pour modifier le statut de publication.",
     errorRestrictNotEncoded:
-      "Impossible : la restriction d’accès ne peut être définie que sur des vidéos entièrement encodées.",
+      "Impossible : la restriction d’accès ne peut être définie que sur des vidéos entièrement encodées.",
     errorDownloadNotEncoded:
-      "Impossible : le téléchargement ne peut être configuré que sur des vidéos encodées.",
+      "Impossible : le téléchargement ne peut être configuré que sur des vidéos encodées.",
     errorCommentsNotEncoded:
-      "Impossible : les paramètres de commentaires ne s’appliquent qu’aux vidéos encodées.",
+      "Impossible : les paramètres de commentaires ne s’appliquent qu’aux vidéos encodées.",
   },
   table: {
     // Columns
@@ -609,7 +609,7 @@ export const fr = {
     duplicating: "Duplication…",
     delete: "Supprimer la vidéo",
     deleteConfirm:
-      "Êtes-vous sûr·e de vouloir supprimer la vidéo « {title} » ?",
+      "Êtes-vous sûr·e de vouloir supprimer la vidéo « {title} » ?",
   },
   videoPlayer: {
     unableToLoad: "Impossible de charger la vidéo.",
@@ -650,11 +650,11 @@ export const fr = {
     editVideo: "Éditer la vidéo",
     addToPlaylist: "Ajouter à une liste de lecture",
     copyLink: "Copier le lien",
-    linkCopied: "Lien copié !",
+    linkCopied: "Lien copié !",
     seeMore: "Voir plus",
     seeLess: "Voir moins",
     download: "Télécharger",
-    chooseQuality: "Choisir la qualité :",
+    chooseQuality: "Choisir la qualité :",
     shareOn: "Partager sur {network}",
 
     // Information
@@ -682,8 +682,8 @@ export const fr = {
     protectedByPassword: "Cette vidéo est protégée par un mot de passe.",
     unlock: "Déverrouiller la vidéo",
     unlocking: "Déverrouillage…",
-    videoAddedToPlaylist: "Vidéo ajoutée à la playlist « {title} ».",
-    videoRemovedFromPlaylist: "Vidéo retirée de la playlist « {title} ».",
+    videoAddedToPlaylist: "Vidéo ajoutée à la playlist « {title} ».",
+    videoRemovedFromPlaylist: "Vidéo retirée de la playlist « {title} ».",
     videoAddedToFavorites: "Vidéo ajoutée à vos favoris.",
     videoRemovedFromFavorites: "Vidéo retirée de vos favoris.",
   },
@@ -696,7 +696,7 @@ export const fr = {
 
     // Messages
     addError:
-      "Impossible d’ajouter ce contributeur (peut-être déjà ajouté avec ce rôle ?)",
+      "Impossible d’ajouter ce contributeur (peut-être déjà ajouté avec ce rôle ?)",
     noContributors: "Aucun contributeur associé.",
     roles: {
       actor: "Acteur",
@@ -714,7 +714,7 @@ export const fr = {
     addTitle: "Ajouter un document",
     titleLabel: "Titre du document",
     dropzone: "Glissez et déposez un fichier ici",
-    selectedFile: "Fichier sélectionné :",
+    selectedFile: "Fichier sélectionné :",
     privateLabel:
       "Document privé (visible uniquement par le propriétaire et les co-propriétaires)",
     addBtn: "Ajouter le document",
@@ -729,7 +729,7 @@ export const fr = {
     fillTitleAndFile:
       "Veuillez renseigner un titre et sélectionner un fichier.",
     uploadError: "Erreur lors de l’upload du document.",
-    deleteConfirm: "Voulez-vous vraiment supprimer ce document ?",
+    deleteConfirm: "Voulez-vous vraiment supprimer ce document ?",
     deleteError: "Erreur lors de la suppression.",
     loadError: "Impossible de charger les documents.",
   },
@@ -737,7 +737,7 @@ export const fr = {
     // Adding
     addTitle: "Ajouter un chapitre",
     titleLabel: "Titre du chapitre",
-    titlePlaceholder: "Ex : Introduction, Démo, Conclusion…",
+    titlePlaceholder: "Ex : Introduction, Démo, Conclusion…",
     captureMoment: "Capturer ce moment",
     captureTooltip: "Copie le temps actuel dans le champ Temps",
     timeLabel: "Temps",
@@ -942,14 +942,14 @@ export const fr = {
 
     // Messages & validation
     fillRequiredFields:
-      "Veuillez remplir le(s) champ(s) obligatoire(s) avant de continuer : {fields}.",
+      "Veuillez remplir le(s) champ(s) obligatoire(s) avant de continuer : {fields}.",
     fillRequiredFieldsStep:
-      "Veuillez remplir le(s) champ(s) obligatoire(s) de l’étape « {step} » avant de continuer : {fields}.",
+      "Veuillez remplir le(s) champ(s) obligatoire(s) de l’étape « {step} » avant de continuer : {fields}.",
     restrictedNeedsOption:
       "Pour un statut restreint, choisissez au moins une restriction.",
     noPermission: "Vous n’avez pas les droits pour modifier cette vidéo.",
     loginRequired: "Vous devez être connecté·e pour modifier cette vidéo.",
-    updateSuccess: "Vidéo mise à jour avec succès !",
+    updateSuccess: "Vidéo mise à jour avec succès !",
 
     // Subtitles
     addSubtitle: "Ajouter un sous-titre",
@@ -958,7 +958,7 @@ export const fr = {
     subtitleDescription:
       "Ajoutez des fichiers de sous-titres au format .vtt ou .srt. Chaque fichier correspond à une langue.",
     subtitleLanguageLabel: "Langue",
-    subtitleSupportedFormat: "Formats supportés : {format}",
+    subtitleSupportedFormat: "Formats supportés : {format}",
     addSubtitleBtn: "Ajouter le sous-titre",
     cannotAddSubtitle: "Impossible d’ajouter un sous-titre à cette vidéo.",
     selectSubtitleFile: "Veuillez sélectionner un fichier de sous-titre.",
