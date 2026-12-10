@@ -51,3 +51,4 @@ detect-french_perso.cjs
 rapport.json
 *-fr-report.json
 RECAP_i18n.md
+lint_results.json
