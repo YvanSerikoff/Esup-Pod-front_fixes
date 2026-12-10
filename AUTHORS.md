@@ -3,8 +3,11 @@
 ## V5 Core Team
 
 - Giorgio UTZERI, University of Lille, France ([@giorgio](https://www.linkedin.com/in/giorgio-utzeri-504b7b25a/))
-- Benjamin SERE, University of Lille, France ([@benjamin](https://www.linkedin.com/in/benjamin-sere-8578b2333/))
+- Benjamin SERE, University of Lille, France ([@benjamin](https://www.linkedin.com/in/benjamin-sere-956094418/))
 - Alice LANGOIS, University of Grenoble, France
+
+- Yvan Serikoff, University of Lille, France ([@yvan](https://www.linkedin.com/in/yvan-serikoff-04625b251/))
+- Yannis Devos, University of Lille, France ([@yannis](https://www.linkedin.com/in/yannis-devos-352030326/))
 
 ## Current Maintainer
 
