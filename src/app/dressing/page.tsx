@@ -79,7 +79,7 @@ export default function DressingPage() {
           onChange={handleFileChange}
         />
         <Button
-          icon={<AddPhotoAlternateIcon/>}
+          icon={<AddPhotoAlternateIcon />}
           onClick={() => fileInputRef.current?.click()}
           disabled={isUploading}
         >
@@ -111,7 +111,7 @@ export default function DressingPage() {
                 </span>
                 <Button
                   color="error"
-                  icon={<DeleteIcon/>}
+                  icon={<DeleteIcon />}
                   onClick={() => handleDelete(wm.id)}
                   aria-label={t("common.delete")}
                 />

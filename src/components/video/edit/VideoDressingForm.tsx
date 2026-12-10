@@ -81,9 +81,7 @@ function CreateDressingPanel({ onBack, onCreated }: CreatePanelProps) {
       <div className={styles.dressingCreateCard}>
         <div className={styles.dressingSectionHeader}>
           <div className={styles.dressingCreateIconCircle}>
-            <AddCircleOutlineIcon
-              className={styles.dressingPrimaryIcon}
-            />
+            <AddCircleOutlineIcon className={styles.dressingPrimaryIcon} />
           </div>
           <div>
             <div className={styles.dressingSectionTitle}>
@@ -251,9 +249,7 @@ export default function VideoDressingForm({ video, onDressingUpdated }: Props) {
       <div className={styles.dressingMainHeader}>
         <div className={styles.dressingMainSectionHeader}>
           <div className={styles.dressingMainIconCircle}>
-            <StyleIcon
-              className={styles.dressingPrimaryIcon}
-            />
+            <StyleIcon className={styles.dressingPrimaryIcon} />
           </div>
           <div>
             <div className={styles.dressingSectionTitle}>
@@ -284,9 +280,7 @@ export default function VideoDressingForm({ video, onDressingUpdated }: Props) {
             msg.ok ? "success" : "error"
           }`}
         >
-          {msg.ok ? (
-            <CheckCircleOutlineIcon fontSize="small" />
-          ) : null}
+          {msg.ok ? <CheckCircleOutlineIcon fontSize="small" /> : null}
           {msg.text}
         </div>
       )}
@@ -324,9 +318,7 @@ export default function VideoDressingForm({ video, onDressingUpdated }: Props) {
             disabled={isUpdating}
           >
             <div className={styles.dressingCardRow}>
-              <DeleteOutlineIcon
-                className={styles.dressingMutedIcon}
-              />
+              <DeleteOutlineIcon className={styles.dressingMutedIcon} />
               <span className={styles.dressingNoneLabel}>
                 {t("videoDressing.noDressing")}
               </span>
@@ -343,9 +335,7 @@ export default function VideoDressingForm({ video, onDressingUpdated }: Props) {
             >
               <div className={styles.dressingCardRow}>
                 <div className={styles.dressingSmallIconCircle}>
-                  <PaletteIcon
-                    className={styles.dressingPaletteIcon}
-                  />
+                  <PaletteIcon className={styles.dressingPaletteIcon} />
                 </div>
                 <div className={styles.dressingCardContent}>
                   <div className={styles.dressingCardTitle}>{d.title}</div>

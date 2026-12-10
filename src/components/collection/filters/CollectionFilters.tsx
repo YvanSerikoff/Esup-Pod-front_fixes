@@ -91,10 +91,7 @@ const FilterChip = ({
     >
       {label}
     </Typography>
-    <CloseIcon
-      fontSize="small"
-      className={styles["filter-chip-close"]}
-    />
+    <CloseIcon fontSize="small" className={styles["filter-chip-close"]} />
   </div>
 );
 

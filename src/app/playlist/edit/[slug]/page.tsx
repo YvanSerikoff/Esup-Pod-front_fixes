@@ -288,7 +288,7 @@ export default function EditPlaylist() {
                 color="brand"
                 variant="bordered"
                 type="button"
-                icon={<RemoveRedEyeIcon/>}
+                icon={<RemoveRedEyeIcon />}
                 iconPosition="right"
                 onClick={() =>
                   openConfirmLeave(() => router.push(`/playlist/${slug}`))

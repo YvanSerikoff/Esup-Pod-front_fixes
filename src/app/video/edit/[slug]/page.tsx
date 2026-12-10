@@ -223,7 +223,7 @@ export default function EditVideo() {
   const MOBILE_STEPS = [
     {
       label: ALL_STEPS[0],
-      icon: <UploadFileIcon/>,
+      icon: <UploadFileIcon />,
       index: 0,
     },
     { label: ALL_STEPS[1], icon: <ListAltIcon />, index: 1 },
@@ -1108,8 +1108,7 @@ export default function EditVideo() {
                   htmlFor="thumbnail-input"
                   className={styles["vignette-overlay-btn"]}
                 >
-                  <UploadFileIcon fontSize="small" />{" "}
-                  {t("videoEdit.changeBtn")}
+                  <UploadFileIcon fontSize="small" /> {t("videoEdit.changeBtn")}
                 </label>
                 <button
                   type="button"
@@ -1127,9 +1126,7 @@ export default function EditVideo() {
               className={styles["vignette-empty-zone"]}
             >
               <div className={styles["vignette-empty-icon"]}>
-                <UploadFileIcon
-                  className={styles["vignette-upload-icon"]}
-                />
+                <UploadFileIcon className={styles["vignette-upload-icon"]} />
               </div>
               <span className={styles["vignette-empty-title"]}>
                 {t("videoEdit.uploadThumbnailBtn")}
@@ -1563,8 +1560,7 @@ export default function EditVideo() {
                   disabled={!hasEncodedSource}
                   onClick={() => setDressingModalOpen(true)}
                 >
-                  <StyleIcon fontSize="small" />{" "}
-                  {t("videoEdit.dressingTitle")}
+                  <StyleIcon fontSize="small" /> {t("videoEdit.dressingTitle")}
                 </button>
               </div>
             </div>
@@ -1589,8 +1585,7 @@ export default function EditVideo() {
                 disabled={!hasEncodedSource}
                 onClick={() => router.push(`/video/edit/${getVideoSlug}/trim`)}
               >
-                <ContentCutIcon fontSize="small" />{" "}
-                {t("videoEdit.trimTitle")}
+                <ContentCutIcon fontSize="small" /> {t("videoEdit.trimTitle")}
               </button>
             </div>
           </div>
@@ -1612,9 +1607,7 @@ export default function EditVideo() {
 
         {!hasSource && (
           <div className={styles["no-source-notice"]}>
-            <PriorityHighIcon
-              className={styles["no-source-notice-icon"]}
-            />
+            <PriorityHighIcon className={styles["no-source-notice-icon"]} />
             <span>{t("videoEdit.noSourceDraftNotice")}</span>
           </div>
         )}
@@ -2036,8 +2029,7 @@ export default function EditVideo() {
                 className="action-pill-btn primary"
                 disabled={isSubmitting}
               >
-                <SaveIcon fontSize="small" />{" "}
-                {t("videoEdit.save")}
+                <SaveIcon fontSize="small" /> {t("videoEdit.save")}
               </button>
             </div>
           </div>
@@ -2050,8 +2042,7 @@ export default function EditVideo() {
             <span className={styles["mobile-video-title"]}>{video?.title}</span>
             {config?.video?.show_views !== false && video?.views != null && (
               <span className={styles["mobile-video-views"]}>
-                <VisibilityIcon fontSize="small" />{" "}
-                {video?.views}
+                <VisibilityIcon fontSize="small" /> {video?.views}
               </span>
             )}
           </div>
@@ -2141,9 +2132,7 @@ export default function EditVideo() {
           PaperProps={{ className: styles["modal-paper"] }}
         >
           <DialogTitle className={styles["modal-title"]}>
-            <BookmarksIcon
-              className={styles["modal-title-icon"]}
-            />
+            <BookmarksIcon className={styles["modal-title-icon"]} />
             {t("videoEdit.chaptersDialogTitle")}
           </DialogTitle>
           <DialogContent dividers>
@@ -2170,9 +2159,7 @@ export default function EditVideo() {
           PaperProps={{ className: styles["modal-paper"] }}
         >
           <DialogTitle className={styles["modal-title"]}>
-            <StyleIcon
-              className={styles["modal-title-icon"]}
-            />
+            <StyleIcon className={styles["modal-title-icon"]} />
             {t("videoEdit.dressingTitle")}
           </DialogTitle>
           <DialogContent dividers>
@@ -2204,9 +2191,7 @@ export default function EditVideo() {
           PaperProps={{ className: styles["modal-paper"] }}
         >
           <DialogTitle className={styles["modal-title"]}>
-            <SubtitlesIcon
-              className={styles["modal-title-icon"]}
-            />
+            <SubtitlesIcon className={styles["modal-title-icon"]} />
             {t("videoEdit.subtitlesTitle")}
           </DialogTitle>
           <DialogContent dividers>
@@ -2332,9 +2317,7 @@ export default function EditVideo() {
           PaperProps={{ className: styles["modal-paper"] }}
         >
           <DialogTitle className={styles["modal-title"]}>
-            <AttachFileIcon
-              className={styles["modal-title-icon"]}
-            />
+            <AttachFileIcon className={styles["modal-title-icon"]} />
             {t("videoEdit.documentsTitle")}
           </DialogTitle>
           <DialogContent dividers>
@@ -2361,9 +2344,7 @@ export default function EditVideo() {
           PaperProps={{ className: styles["modal-paper"] }}
         >
           <DialogTitle className={styles["modal-title"]}>
-            <GroupIcon
-              className={styles["modal-title-icon"]}
-            />
+            <GroupIcon className={styles["modal-title-icon"]} />
             {t("videoEdit.contributorsTitle")}
           </DialogTitle>
           <DialogContent dividers>
@@ -2393,9 +2374,7 @@ export default function EditVideo() {
           PaperProps={{ className: styles["modal-paper"] }}
         >
           <DialogTitle className={styles["modal-title"]}>
-            <SwitchVideoIcon
-              className={styles["modal-title-icon"]}
-            />
+            <SwitchVideoIcon className={styles["modal-title-icon"]} />
             {t("videoEdit.changeSourceTitle")}
           </DialogTitle>
           <DialogContent dividers>
@@ -2499,8 +2478,7 @@ export default function EditVideo() {
               className="action-pill-btn primary"
               disabled={isSubmitting}
             >
-              <SaveIcon fontSize="small" />{" "}
-              {t("videoEdit.save")}
+              <SaveIcon fontSize="small" /> {t("videoEdit.save")}
             </button>
             <button
               type="button"
@@ -2509,8 +2487,7 @@ export default function EditVideo() {
                 openConfirmLeave(() => router.push(`/video/${getVideoSlug}`))
               }
             >
-              <CloseIcon fontSize="small" />{" "}
-              {t("videoEdit.quit")}
+              <CloseIcon fontSize="small" /> {t("videoEdit.quit")}
             </button>
           </div>
         </div>
@@ -2590,9 +2567,7 @@ export default function EditVideo() {
                           className={styles["stepper-status-icon"]}
                         />
                       ) : isCompleted && !isActive ? (
-                        <CheckIcon
-                          className={styles["stepper-status-icon"]}
-                        />
+                        <CheckIcon className={styles["stepper-status-icon"]} />
                       ) : (
                         index + 1
                       )}
@@ -2717,9 +2692,7 @@ export default function EditVideo() {
         PaperProps={{ className: styles["modal-paper"] }}
       >
         <DialogTitle className={styles["modal-title"]}>
-          <BookmarksIcon
-            className={styles["modal-title-icon"]}
-          />
+          <BookmarksIcon className={styles["modal-title-icon"]} />
           {t("videoEdit.chaptersDialogTitle")}
         </DialogTitle>
         <DialogContent dividers>
@@ -2746,9 +2719,7 @@ export default function EditVideo() {
         PaperProps={{ className: styles["modal-paper"] }}
       >
         <DialogTitle className={styles["modal-title"]}>
-          <StyleIcon
-            className={styles["modal-title-icon"]}
-          />
+          <StyleIcon className={styles["modal-title-icon"]} />
           {t("videoEdit.dressingTitle")}
         </DialogTitle>
         <DialogContent dividers>
@@ -2780,9 +2751,7 @@ export default function EditVideo() {
         PaperProps={{ className: styles["modal-paper"] }}
       >
         <DialogTitle className={styles["modal-title"]}>
-          <SubtitlesIcon
-            className={styles["modal-title-icon"]}
-          />
+          <SubtitlesIcon className={styles["modal-title-icon"]} />
           {t("videoEdit.subtitlesTitle")}
         </DialogTitle>
         <DialogContent dividers>
@@ -2910,9 +2879,7 @@ export default function EditVideo() {
         PaperProps={{ className: styles["modal-paper"] }}
       >
         <DialogTitle className={styles["modal-title"]}>
-          <AttachFileIcon
-            className={styles["modal-title-icon"]}
-          />
+          <AttachFileIcon className={styles["modal-title-icon"]} />
           {t("videoEdit.documentsTitle")}
         </DialogTitle>
         <DialogContent dividers>
@@ -2939,9 +2906,7 @@ export default function EditVideo() {
         PaperProps={{ className: styles["modal-paper"] }}
       >
         <DialogTitle className={styles["modal-title"]}>
-          <GroupIcon
-            className={styles["modal-title-icon"]}
-          />
+          <GroupIcon className={styles["modal-title-icon"]} />
           {t("videoEdit.contributorsTitle")}
         </DialogTitle>
         <DialogContent dividers>
@@ -2971,9 +2936,7 @@ export default function EditVideo() {
         PaperProps={{ className: styles["modal-paper"] }}
       >
         <DialogTitle className={styles["modal-title"]}>
-          <SwitchVideoIcon
-            className={styles["modal-title-icon"]}
-          />
+          <SwitchVideoIcon className={styles["modal-title-icon"]} />
           {t("videoEdit.changeSourceTitle")}
         </DialogTitle>
         <DialogContent dividers>

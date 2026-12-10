@@ -66,8 +66,7 @@ export default function VideoDownloadMenu({
   return (
     <>
       <button className={className} onClick={handleClick} type="button">
-        <DownloadIcon fontSize="small" />{" "}
-        {t("videoPage.download")}
+        <DownloadIcon fontSize="small" /> {t("videoPage.download")}
       </button>
 
       {options.length > 0 && (

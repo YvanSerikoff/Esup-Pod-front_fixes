@@ -548,10 +548,7 @@ export default function BulkActionsBar({
         <div className={styles.bulkModalContent}>
           {/* Deletion warning */}
           {selectedAction === "delete" && (
-            <Alert
-              severity="warning"
-              icon={<WarningAmberIcon />}
-            >
+            <Alert severity="warning" icon={<WarningAmberIcon />}>
               {t.rich("bulk.deleteVideosWarning", {
                 count,
                 strong: (chunks) => <strong>{chunks}</strong>,

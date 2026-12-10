@@ -43,16 +43,8 @@ export function LanguageSelector({ className }: LanguageSelectorProps) {
         aria-haspopup="true"
         aria-expanded={open ? "true" : undefined}
         aria-label={t("common.changeLanguage")}
-        startIcon={
-          <LanguageIcon
-            className={styles["language-icon"]}
-          />
-        }
-        endIcon={
-          <ExpandMoreIcon
-            className={styles["language-expand-icon"]}
-          />
-        }
+        startIcon={<LanguageIcon className={styles["language-icon"]} />}
+        endIcon={<ExpandMoreIcon className={styles["language-expand-icon"]} />}
         className={`${styles["language-button"]} ${className || ""}`}
       >
         <span>{locale.toUpperCase()}</span>
@@ -83,9 +75,7 @@ export function LanguageSelector({ className }: LanguageSelectorProps) {
             >
               <span>{loc.label}</span>
               {isSelected && (
-                <CheckIcon
-                  className={styles["language-selected-icon"]}
-                />
+                <CheckIcon className={styles["language-selected-icon"]} />
               )}
             </MenuItem>
           );

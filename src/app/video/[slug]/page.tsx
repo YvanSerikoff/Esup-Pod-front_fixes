@@ -565,8 +565,7 @@ export default function Video() {
                   disabled
                   title={t("common.commingSoon")}
                 >
-                  <FlagIcon fontSize="small" />{" "}
-                  {t("videoPage.report")}
+                  <FlagIcon fontSize="small" /> {t("videoPage.report")}
                 </button>
                 {isOwnerOrCoOwner && canEdit && (
                   <Button
@@ -921,8 +920,7 @@ export default function Video() {
               <br />
               <div className={styles["sidebar-list-item"]}>
                 <h3>
-                  <LibraryBooksIcon fontSize="small" />{" "}
-                  {t("videoPage.type")}
+                  <LibraryBooksIcon fontSize="small" /> {t("videoPage.type")}
                 </h3>
                 <p className={styles["sidebar-text"]}>
                   {video.type_name || t("videoPage.none")}
@@ -932,8 +930,7 @@ export default function Video() {
               {video.date_of_event && (
                 <div className={styles["sidebar-list-item"]}>
                   <h3>
-                    <PieChartIcon fontSize="small" />{" "}
-                    {t("videoPage.eventDate")}
+                    <PieChartIcon fontSize="small" /> {t("videoPage.eventDate")}
                   </h3>
                   <p className={styles["sidebar-text"]}>
                     {formatDateOnly(video.date_of_event, locale)}
@@ -988,8 +985,7 @@ export default function Video() {
 
               <div className={styles["sidebar-list-item"]}>
                 <h3>
-                  <MonitorIcon fontSize="small" />{" "}
-                  {t("videoPage.license")}
+                  <MonitorIcon fontSize="small" /> {t("videoPage.license")}
                 </h3>
                 <p className={styles["sidebar-text"]}>
                   {video.license ?? t("videoPage.none")}
@@ -998,8 +994,7 @@ export default function Video() {
 
               <div className={styles["sidebar-list-item"]}>
                 <h3>
-                  <PieChartIcon fontSize="small" />{" "}
-                  {t("videoPage.cursus")}
+                  <PieChartIcon fontSize="small" /> {t("videoPage.cursus")}
                 </h3>
                 <p className={styles["sidebar-text"]}>
                   {getCursusLabel(video.cursus, t)}

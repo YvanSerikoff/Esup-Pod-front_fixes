@@ -230,7 +230,7 @@ export default function FavoritesPlaylistPage() {
                 size="small"
                 onClick={handleStartFavoritesPlaylist}
               >
-                <PlayArrowIcon/>
+                <PlayArrowIcon />
                 {t("favorites.startPlaylist")}
               </Button>
             </div>

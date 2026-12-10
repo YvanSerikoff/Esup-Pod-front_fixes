@@ -234,12 +234,8 @@ export default function FilterDropdown({
                             />
                           ) : (
                             <Checkbox
-                              checkedIcon={
-                                <RadioButtonCheckedIcon />
-                              }
-                              icon={
-                                <RadioButtonUncheckedIcon />
-                              }
+                              checkedIcon={<RadioButtonCheckedIcon />}
+                              icon={<RadioButtonUncheckedIcon />}
                               checked={selectedValues.includes(option.value)}
                               onChange={() => handleToggle(option.value)}
                               size="small"

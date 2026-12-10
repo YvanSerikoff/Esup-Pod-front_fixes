@@ -285,9 +285,7 @@ export default function AddVideo() {
         PaperProps={{ className: styles["empty-record-dialog-paper"] }}
       >
         <DialogTitle className={styles["empty-record-dialog-title"]}>
-          <NoteAddIcon
-            className={styles["empty-record-dialog-icon"]}
-          />
+          <NoteAddIcon className={styles["empty-record-dialog-icon"]} />
           {t("a11y.createEmptyRecord")}
         </DialogTitle>
         <DialogContent dividers>

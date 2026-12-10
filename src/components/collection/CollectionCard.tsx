@@ -75,10 +75,7 @@ export default function CollectionCard(props: CollectionCardProps) {
                 </Typography>
               </Box>
               <Box className={styles.statistic}>
-                <StyleIcon
-                  fontSize="small"
-                  className={styles.statisticIcon}
-                />
+                <StyleIcon fontSize="small" className={styles.statisticIcon} />
                 <Typography
                   variant="body2"
                   color="text.secondary"
@@ -143,10 +140,7 @@ export default function CollectionCard(props: CollectionCardProps) {
               </Typography>
             </Box>
             <Box className={styles.statistic}>
-              <StyleIcon
-                fontSize="small"
-                className={styles.statisticIcon}
-              />
+              <StyleIcon fontSize="small" className={styles.statisticIcon} />
               <Typography
                 variant="body2"
                 color="text.secondary"

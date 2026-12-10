@@ -41,7 +41,7 @@ export function ProfileMenuContent({
           onClick={onClose}
           aria-label={t("sidebar.closeMenu")}
         >
-          <CloseIcon/>
+          <CloseIcon />
         </Button>
       )}
 
@@ -56,9 +56,7 @@ export function ProfileMenuContent({
           component={Link}
           href="/profile-picture"
         >
-          <PanoramaOutlinedIcon
-            className={styles["menu-item-icon"]}
-          />
+          <PanoramaOutlinedIcon className={styles["menu-item-icon"]} />
           {t("navbar.myProfileImage")}
         </MenuItem>
 
@@ -69,9 +67,7 @@ export function ProfileMenuContent({
             component={Link}
             href="/dressing"
           >
-            <PaletteOutlinedIcon
-              className={styles["menu-item-icon"]}
-            />
+            <PaletteOutlinedIcon className={styles["menu-item-icon"]} />
             {t("preferences.dressing")}
           </MenuItem>
         )}
@@ -97,9 +93,7 @@ export function ProfileMenuContent({
           className={styles["navbar-profil-menu-item"]}
           onClick={onLogout}
         >
-          <LogoutOutlinedIcon
-            className={styles["menu-item-icon"]}
-          />
+          <LogoutOutlinedIcon className={styles["menu-item-icon"]} />
           {t("common.logout")}
         </MenuItem>
       </div>

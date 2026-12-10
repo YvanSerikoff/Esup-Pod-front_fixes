@@ -239,11 +239,7 @@ export default function VideoChaptersForm({ video }: Props) {
                 className={styles.chapterPlayButton}
                 title={isPlaying ? t("common.pause") : t("common.play")}
               >
-                {isPlaying ? (
-                  <PauseIcon />
-                ) : (
-                  <PlayArrowIcon />
-                )}
+                {isPlaying ? <PauseIcon /> : <PlayArrowIcon />}
               </button>
 
               {/* Current time */}
@@ -270,9 +266,7 @@ export default function VideoChaptersForm({ video }: Props) {
         ) : (
           /* NOT ENCODED YET */
           <div className={styles.chapterUnavailable}>
-            <BookmarksIcon
-              className={styles.chapterUnavailableIcon}
-            />
+            <BookmarksIcon className={styles.chapterUnavailableIcon} />
             <span className={styles.chapterUnavailableTitle}>
               {t("videoPlayer.encodingInProgress")}
             </span>
@@ -286,9 +280,7 @@ export default function VideoChaptersForm({ video }: Props) {
       {/* ── CHAPTER LIST ───────────────────────────────────────── */}
       <div className={styles.chapterList}>
         <div className={styles.chapterListHeader}>
-          <BookmarksIcon
-            className={styles.chapterListIcon}
-          />
+          <BookmarksIcon className={styles.chapterListIcon} />
           <span className={styles.chapterListTitle}>
             {t("chapters.countLabel", { count: sortedChapters.length })}
           </span>

@@ -148,9 +148,7 @@ export default function VideoCard(props: VideosCardProps) {
                 )}
                 {video.encoding_status == "PR" && isOwner && (
                   <Tooltip title={t("videoPlayer.encodingInProgress")}>
-                    <DownloadingIcon
-                      className={styles["downloading-icon"]}
-                    />
+                    <DownloadingIcon className={styles["downloading-icon"]} />
                   </Tooltip>
                 )}
                 {video.encoding_status == "DO" && isOwner && (
@@ -170,16 +168,12 @@ export default function VideoCard(props: VideosCardProps) {
                 )}
                 {video.has_password && (
                   <Tooltip title={t("common.passwordProtected")}>
-                    <LockOutlinedIcon
-                      className={styles["status-icon"]}
-                    />
+                    <LockOutlinedIcon className={styles["status-icon"]} />
                   </Tooltip>
                 )}
                 {video.is_auth_required && (
                   <Tooltip title={t("videoEdit.authUserOnly")}>
-                    <ShieldOutlinedIcon
-                      className={styles["status-icon"]}
-                    />
+                    <ShieldOutlinedIcon className={styles["status-icon"]} />
                   </Tooltip>
                 )}
                 {isOwner && (

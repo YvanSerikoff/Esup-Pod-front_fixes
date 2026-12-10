@@ -79,12 +79,9 @@ export default function VideoShareMenu({ video, className }: Props) {
     const name = iconName.toLowerCase();
     if (name.includes("x") || name.includes("twitter"))
       return <XIcon fontSize="small" />;
-    if (name.includes("facebook"))
-      return <FacebookIcon fontSize="small" />;
-    if (name.includes("linkedin"))
-      return <LinkedInIcon   fontSize="small" />;
-    if (name.includes("whatsapp"))
-      return <WhatsAppIcon fontSize="small" />;
+    if (name.includes("facebook")) return <FacebookIcon fontSize="small" />;
+    if (name.includes("linkedin")) return <LinkedInIcon fontSize="small" />;
+    if (name.includes("whatsapp")) return <WhatsAppIcon fontSize="small" />;
     return <LanguageIcon fontSize="small" />;
   };
 

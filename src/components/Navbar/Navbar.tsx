@@ -73,9 +73,7 @@ export function PreferencesMenu() {
           size="small"
           className={styles["preferences-button"]}
         >
-          <SettingsIcon
-            className={styles["preferences-icon"]}
-          />
+          <SettingsIcon className={styles["preferences-icon"]} />
         </IconButton>
       </Tooltip>
 
@@ -98,13 +96,9 @@ export function PreferencesMenu() {
           className={styles["preferences-menu-item"]}
         >
           {isDark ? (
-            <LightModeOutlinedIcon
-              className={styles["preferences-sun-icon"]}
-            />
+            <LightModeOutlinedIcon className={styles["preferences-sun-icon"]} />
           ) : (
-            <DarkModeOutlinedIcon
-              className={styles["preferences-icon"]}
-            />
+            <DarkModeOutlinedIcon className={styles["preferences-icon"]} />
           )}
           <Typography variant="body2" fontWeight={500}>
             {isDark
@@ -125,9 +119,7 @@ export function PreferencesMenu() {
           onClick={handleClose}
           className={styles["preferences-menu-item"]}
         >
-          <SettingsIcon
-            className={styles["preferences-icon"]}
-          />
+          <SettingsIcon className={styles["preferences-icon"]} />
           <Typography variant="body2" fontWeight={500}>
             {t("preferences.title")}
           </Typography>
@@ -302,11 +294,7 @@ export default function Navbar() {
                 onClick={handleFixSidebar}
                 className={styles["navbar-button-menu"]}
               >
-                {sidebarOpen ? (
-                  <MenuOpenIcon/>
-                ) : (
-                  <MenuIcon/>
-                )}
+                {sidebarOpen ? <MenuOpenIcon /> : <MenuIcon />}
               </button>
             </div>
 
