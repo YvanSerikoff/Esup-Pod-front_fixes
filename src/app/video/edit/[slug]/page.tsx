@@ -1132,7 +1132,7 @@ export default function EditVideo() {
                 {t("videoEdit.uploadThumbnailBtn")}
               </span>
               <span className={styles["vignette-empty-hint"]}>
-                {t("videoEdit.thumbnailDimensionsHint")}
+                {t("videoEdit.thumbnailDimensionsHint", { extensions: allowedImgExtensions })}
               </span>
             </label>
           )}

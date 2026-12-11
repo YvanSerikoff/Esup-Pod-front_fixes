@@ -843,7 +843,7 @@ export const en: TranslationKeys = {
     tagsHelper: "Enter keywords separated by commas.",
     thumbnailLabel: "Thumbnails",
     uploadThumbnailBtn: "+ Upload a thumbnail",
-    thumbnailDimensionsHint: "JPG or PNG · Recommended: 1280 × 720 px",
+    thumbnailDimensionsHint: "Supported formats: {extensions} · Recommended: 1280 × 720 px",
     thumbnailCopyrightHelper:
       "The thumbnail must comply with community guidelines. Make sure you have the appropriate copyright permissions for the image.",
     changeBtn: "Change",
