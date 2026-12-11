@@ -255,7 +255,7 @@ export const fr = {
     chooseVideoOrAudioFile: "Choisissez un fichier audio ou vidéo",
     supportedFormats: "Formats supportés : {formats}",
     fileSizeLimit:
-      "La taille du fichier doit être <bold>inférieure à {maxSize} Go.</bold>",
+      "La taille du fichier doit être <bold>inférieure à {maxSize} Go.</bold>",
     uploadTimeInfo:
       "Le temps d’envoi dépend de la taille de votre fichier et de votre vitesse de téléchargement.",
     uploadWarning:
@@ -362,11 +362,8 @@ export const fr = {
     welcomeIntro:
       "La vidéo est un média de choix quand il s’agit de communiquer, d’enseigner et d’apprendre. Voici quelques usages qui pourraient vous intéresser.",
     howToTitle: "Comment faire ?",
-    howToDescPrefix:
-      "Vous avez envie de mettre en ligne vos propres contenus ? Ce ",
-    quickGuideLink: "guide de prise en main",
-    howToDescSuffix:
-      " rapide vous présentera les fonctionnalités de base de Pod.",
+    howToDesc:
+      "Vous avez envie de mettre en ligne vos propres contenus ? Ce <guideLink>guide de prise en main rapide</guideLink> vous présentera les fonctionnalités de base de Pod.",
     btnUsePod: "Utiliser pod",
     btnHowTo: "Comment faire",
     btnCopyright: "Du droit d’auteur",

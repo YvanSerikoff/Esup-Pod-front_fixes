@@ -82,11 +82,13 @@ export default function Accueil() {
                 {t("home.howToTitle")}
               </Link>
               <p className={styles["welcome-description"]}>
-                {t("home.howToDescPrefix")}
-                <Link href="/pages/use-pod" className={styles["welcome-link"]}>
-                  {t("home.quickGuideLink")}
-                </Link>
-                {t("home.howToDescSuffix")}
+                {t.rich("home.howToDesc", {
+                  guideLink: (chunks) => (
+                    <Link href="/pages/use-pod" className={styles["welcome-link"]}>
+                      {chunks}
+                    </Link>
+                  ),
+                })}
               </p>
             </div>
           </div>

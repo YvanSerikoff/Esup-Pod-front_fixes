@@ -372,9 +372,8 @@ export const es: TranslationKeys = {
     welcomeIntro:
       "El vídeo es un medio excelente para comunicar, enseñar y aprender. Estos son algunos usos que podrían interesarte.",
     howToTitle: "¿Cómo hacerlo?",
-    howToDescPrefix: "¿Quieres publicar tus propios contenidos? Esta ",
-    quickGuideLink: "guía rápida de uso",
-    howToDescSuffix: " te presentará las funciones básicas de Pod.",
+    howToDesc:
+      "¿Quieres publicar tus propios contenidos? Esta <guideLink>guía rápida de uso</guideLink> te presentará las funciones básicas de Pod.",
     btnUsePod: "Usar Pod",
     btnHowTo: "Cómo hacerlo",
     btnCopyright: "Derechos de autor",
