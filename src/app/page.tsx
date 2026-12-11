@@ -84,7 +84,10 @@ export default function Accueil() {
               <p className={styles["welcome-description"]}>
                 {t.rich("home.howToDesc", {
                   guideLink: (chunks) => (
-                    <Link href="/pages/use-pod" className={styles["welcome-link"]}>
+                    <Link
+                      href="/pages/use-pod"
+                      className={styles["welcome-link"]}
+                    >
                       {chunks}
                     </Link>
                   ),
