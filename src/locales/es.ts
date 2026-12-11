@@ -854,7 +854,8 @@ export const es: TranslationKeys = {
     tagsHelper: "Introduce palabras clave separadas por comas.",
     thumbnailLabel: "Miniaturas",
     uploadThumbnailBtn: "+ Importar una miniatura",
-    thumbnailDimensionsHint: "Formatos soportados: {extensions} · Recomendado: 1280 × 720 px",
+    thumbnailDimensionsHint:
+      "Formatos soportados: {extensions} · Recomendado: 1280 × 720 px",
     thumbnailCopyrightHelper:
       "La miniatura debe respetar las normas de la comunidad. Asegúrate de disponer de los derechos de autor adecuados para la imagen.",
     changeBtn: "Cambiar",

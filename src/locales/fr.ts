@@ -832,7 +832,8 @@ export const fr = {
     tagsHelper: "Saisissez des mots-clés séparés par des virgules.",
     thumbnailLabel: "Vignettes",
     uploadThumbnailBtn: "+ Importer une vignette",
-    thumbnailDimensionsHint: "Formats supportés : {extensions} · Recommandé : 1280 × 720 px",
+    thumbnailDimensionsHint:
+      "Formats supportés : {extensions} · Recommandé : 1280 × 720 px",
     thumbnailCopyrightHelper:
       "La vignette doit respecter les règles de la communauté. Assurez-vous de disposez des droits d’auteurs de l’image.",
     changeBtn: "Changer",
